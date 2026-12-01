@@ -1,11 +1,10 @@
 {
-  "updated": "2026-11-30T08:42:37+00:00",
+  "updated": "2026-12-01T02:36:48+00:00",
   "channels": 28,
   "missing_upstream": [
     "WION.in@SD"
   ],
   "unreachable_from_github": [
-    "RepublicBharat.in@SD",
     "TimesNow.in@SD"
   ],
   "detail": [
@@ -121,7 +120,7 @@
       "key": "RepublicBharat.in@SD",
       "name": "Republic Bharat",
       "streams_available": 1,
-      "best_stream_ok": false
+      "best_stream_ok": true
     },
     {
       "key": "RepublicTV.in@SD",
