@@ -2153,34 +2153,34 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-08/158254/assets/p28985590_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261208183000 +0000" stop="20261208193000 +0000" channel="DDNews.in@SD">
-    <title lang="en">Samachar</title>
-    <desc lang="en">Presents the latest economic, social and political news from India and the world.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p28985590_b_h8_aa_landscape.jpg" />
+    <title lang="en">Decode</title>
+    <desc lang="en">Presents the latest news stories about political, economic, social and cultural issues.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p30378627_b_h8_ac_landscape.jpg" />
   </programme>
   <programme start="20261208193000 +0000" stop="20261208203000 +0000" channel="DDNews.in@SD">
-    <title lang="en">Do Took</title>
-    <desc lang="en">Important figures come together to discuss political and social topics from India.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p12724434_b_h8_ac_landscape.jpg" />
+    <title lang="en">News Night</title>
+    <desc lang="en">Offers detailed insights into major global and domestic developments.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p31251890_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261208203000 +0000" stop="20261208213000 +0000" channel="DDNews.in@SD">
-    <title lang="en">De Code</title>
-    <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
-  </programme>
-  <programme start="20261208213000 +0000" stop="20261208223000 +0000" channel="DDNews.in@SD">
-    <title lang="en">Samachar</title>
-    <desc lang="en">Presents the latest economic, social and political news from India and the world.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p28985590_b_h8_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261208223000 +0000" stop="20261208233000 +0000" channel="DDNews.in@SD">
     <title lang="en">Do Took</title>
     <desc lang="en">Important figures come together to discuss political and social topics from India.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p12724434_b_h8_ac_landscape.jpg" />
   </programme>
+  <programme start="20261208213000 +0000" stop="20261208223000 +0000" channel="DDNews.in@SD">
+    <title lang="en">Decode</title>
+    <desc lang="en">Presents the latest news stories about political, economic, social and cultural issues.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p30378627_b_h8_ac_landscape.jpg" />
+  </programme>
+  <programme start="20261208223000 +0000" stop="20261208233000 +0000" channel="DDNews.in@SD">
+    <title lang="en">News Night</title>
+    <desc lang="en">Offers detailed insights into major global and domestic developments.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p31251890_b_h8_ab_landscape.jpg" />
+  </programme>
   <programme start="20261208233000 +0000" stop="20261209003000 +0000" channel="DDNews.in@SD">
-    <title lang="en">De Code</title>
-    <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
+    <title lang="en">Do Took</title>
+    <desc lang="en">Important figures come together to discuss political and social topics from India.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p12724434_b_h8_ac_landscape.jpg" />
   </programme>
   <programme start="20261209003000 +0000" stop="20261209010000 +0000" channel="DDNews.in@SD">
     <title lang="en">Rangtarang</title>
@@ -2188,9 +2188,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p873979_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261209010000 +0000" stop="20261209011500 +0000" channel="DDNews.in@SD">
-    <title lang="en">Sanskrit Vaarta</title>
-    <desc lang="en">Presents the latest news updates on politics and the economy in Sanskrit.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p26195697_b_h8_aa_landscape.jpg" />
+    <title lang="en">Sanskrit Vaarta Samachar</title>
+    <desc lang="en">Bridges the ancient language and modern reportage to deliver current events in Sanskrit.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p31252032_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209011500 +0000" stop="20261209013000 +0000" channel="DDNews.in@SD">
     <title lang="en">Samachar With HI</title>
@@ -2213,9 +2213,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p10941852_b_h8_ad_landscape.jpg" />
   </programme>
   <programme start="20261209033000 +0000" stop="20261209040000 +0000" channel="DDNews.in@SD">
-    <title lang="en">Exprees100</title>
-    <desc lang="en">.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p31377516_b_h8_aa_landscape.jpg" />
+    <title lang="en">Express 100</title>
+    <desc lang="en">Presents the latest breaking news and updates on various trending topics.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p26195734_b_h10_ac_landscape.jpg" />
   </programme>
   <programme start="20261209040000 +0000" stop="20261209043000 +0000" channel="DDNews.in@SD">
     <title lang="en">Creators Corner</title>
@@ -2233,9 +2233,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p12682248_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209053000 +0000" stop="20261209063000 +0000" channel="DDNews.in@SD">
-    <title lang="en">11 Baje Ka Live</title>
+    <title lang="en">11 Baje</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261209063000 +0000" stop="20261209070000 +0000" channel="DDNews.in@SD">
     <title lang="en">Samachar</title>
@@ -2243,9 +2243,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p28985590_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209070000 +0000" stop="20261209073000 +0000" channel="DDNews.in@SD">
-    <title lang="en">Exprees100</title>
-    <desc lang="en">.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p31377516_b_h8_aa_landscape.jpg" />
+    <title lang="en">Express 100</title>
+    <desc lang="en">Presents the latest breaking news and updates on various trending topics.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p26195734_b_h10_ac_landscape.jpg" />
   </programme>
   <programme start="20261209073000 +0000" stop="20261209083000 +0000" channel="DDNews.in@SD">
     <title lang="en">Mid Day Prime Hindi</title>
@@ -2258,9 +2258,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p12682248_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209090000 +0000" stop="20261209093000 +0000" channel="DDNews.in@SD">
-    <title lang="en">Next Gen Bharat</title>
-    <desc lang="en">Presents the latest updates on India's technological advancements.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <title lang="en">PGI Chandigarh</title>
+    <desc lang="en">PGI Chandigarh</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/26D59B8475F7A4100CF9D83FF9194D66FC385A3ET.jpg" />
   </programme>
   <programme start="20261209093000 +0000" stop="20261209103000 +0000" channel="DDNews.in@SD">
     <title lang="en">Iss Waqt</title>
@@ -2292,25 +2292,20 @@
     <desc lang="en">Explores the latest events, developments, inventions and discoveries from around the world.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p12739673_b_h10_ab_landscape.jpg" />
   </programme>
-  <programme start="20261209133000 +0000" stop="20261209140000 +0000" channel="DDNews.in@SD">
+  <programme start="20261209133000 +0000" stop="20261209143000 +0000" channel="DDNews.in@SD">
     <title lang="en">Creators Corner</title>
     <desc lang="en">Presents unique, informative and inventive creations across India.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p32143416_b_h8_ab_landscape.jpg" />
   </programme>
-  <programme start="20261209140000 +0000" stop="20261209143000 +0000" channel="DDNews.in@SD">
-    <title lang="en">Spl. Prog. On Poora Sach</title>
-    <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
-  </programme>
   <programme start="20261209143000 +0000" stop="20261209153000 +0000" channel="DDNews.in@SD">
-    <title lang="en">News Night in Hindi</title>
-    <desc lang="en">Delivers current affairs about commerce, athletics, governance and social matters globally.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p11804979_b_h8_aa_landscape.jpg" />
+    <title lang="en">News Night</title>
+    <desc lang="en">Offers detailed insights into major global and domestic developments.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p31251890_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261209153000 +0000" stop="20261209163000 +0000" channel="DDNews.in@SD">
-    <title lang="en">De Code</title>
-    <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
+    <title lang="en">Decode</title>
+    <desc lang="en">Presents the latest news stories about political, economic, social and cultural issues.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/158254/assets/p30378627_b_h8_ac_landscape.jpg" />
   </programme>
   <programme start="20261209163000 +0000" stop="20261209173000 +0000" channel="DDNews.in@SD">
     <title lang="en">Do Took</title>
@@ -4640,12 +4635,12 @@
   </programme>
   <programme start="20261208200000 +0000" stop="20261208203000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">The Buck Stops Here</title>
-    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1218.</desc>
+    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1217.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/154895/assets/p31089070_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261208203000 +0000" stop="20261208210000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">The Buck Stops Here</title>
-    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1218.</desc>
+    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1217.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/154895/assets/p31089070_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261208210000 +0000" stop="20261208213000 +0000" channel="NDTV24x7.in@SD">
@@ -4825,12 +4820,12 @@
   </programme>
   <programme start="20261209143000 +0000" stop="20261209150000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">The Buck Stops Here</title>
-    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1219.</desc>
+    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1218.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/154895/assets/p31089070_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209150000 +0000" stop="20261209153000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">The Buck Stops Here</title>
-    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1219.</desc>
+    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1218.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/154895/assets/p31089070_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209153000 +0000" stop="20261209160000 +0000" channel="NDTV24x7.in@SD">
@@ -5009,9 +5004,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-08/157588/assets/p31087365_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261208090000 +0000" stop="20261208093000 +0000" channel="NDTVIndia.in@SD">
-    <title lang="en">Dhuandhar 100</title>
-    <desc lang="en">The host brings an energetic bulletin of 100 headlines with key updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-08/157588/assets/p31087362_b_h8_ab_landscape.jpg" />
+    <title lang="en">Kushalta Ke Kadam</title>
+    <desc lang="en">Follow the campaign that aims to commend rural women who turned into expert entrepreneurs. S11 E02.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-08/157588/assets/p14167698_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261208093000 +0000" stop="20261208100000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Teen Ka Tarkash</title>
@@ -5584,9 +5579,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261208190000 +0000" stop="20261208193000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Sur Yatra</title>
-    <desc lang="en">A comprehensive compilation of devotional songs is played back-to-back.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17605197_b_h8_aa_landscape.jpg" />
+    <title lang="en">Sangeet Safar</title>
+    <desc lang="en">A comprehensive collection of Gujarati songs by various artists is played back-to-back.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261208193000 +0000" stop="20261208200000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Sangeet Safar</title>
@@ -5594,9 +5589,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261208200000 +0000" stop="20261208203000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Sur Yatra</title>
-    <desc lang="en">A comprehensive compilation of devotional songs is played back-to-back.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17605197_b_h8_aa_landscape.jpg" />
+    <title lang="en">Sangeet Safar</title>
+    <desc lang="en">A comprehensive collection of Gujarati songs by various artists is played back-to-back.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261208203000 +0000" stop="20261208210000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Samachar Superfast</title>
@@ -5614,9 +5609,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p27638476_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261208220000 +0000" stop="20261208223000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Sur Yatra</title>
-    <desc lang="en">A comprehensive compilation of devotional songs is played back-to-back.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17605197_b_h8_aa_landscape.jpg" />
+    <title lang="en">Sangeet Safar</title>
+    <desc lang="en">A comprehensive collection of Gujarati songs by various artists is played back-to-back.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261208223000 +0000" stop="20261208230000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Sangeet Safar</title>
@@ -5624,19 +5619,19 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261208230000 +0000" stop="20261208233000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Sur Yatra</title>
-    <desc lang="en">A comprehensive compilation of devotional songs is played back-to-back.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17605197_b_h8_aa_landscape.jpg" />
+    <title lang="en">Samachar Superfast</title>
+    <desc lang="en">The host presents the most recent news updates from around the world in quick succession.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p27638476_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261208233000 +0000" stop="20261209000000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Sangeet Safar</title>
-    <desc lang="en">A comprehensive collection of Gujarati songs by various artists is played back-to-back.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
+    <title lang="en">Jay Shree Krishna</title>
+    <desc lang="en">The host sheds light on the celebrations of Janmashtami all over India.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p28145624_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209000000 +0000" stop="20261209003000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Sur Yatra</title>
-    <desc lang="en">A comprehensive compilation of devotional songs is played back-to-back.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17605197_b_h8_aa_landscape.jpg" />
+    <title lang="en">Jay Shree Krishna</title>
+    <desc lang="en">The host sheds light on the celebrations of Janmashtami all over India.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p28145624_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209003000 +0000" stop="20261209010000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Arti Vandana</title>
@@ -5649,19 +5644,19 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17605197_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209013000 +0000" stop="20261209020000 +0000" channel="News18Gujarati.in@SD">
+    <title lang="en">Jay Shree Krishna</title>
+    <desc lang="en">The host sheds light on the celebrations of Janmashtami all over India.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p28145624_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261209020000 +0000" stop="20261209023000 +0000" channel="News18Gujarati.in@SD">
+    <title lang="en">Jay Shree Krishna</title>
+    <desc lang="en">The host sheds light on the celebrations of Janmashtami all over India.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p28145624_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261209023000 +0000" stop="20261209030000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Sangeet Safar</title>
     <desc lang="en">A comprehensive collection of Gujarati songs by various artists is played back-to-back.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261209020000 +0000" stop="20261209023000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Sur Yatra</title>
-    <desc lang="en">A comprehensive compilation of devotional songs is played back-to-back.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17605197_b_h8_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261209023000 +0000" stop="20261209030000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Morning 100</title>
-    <desc lang="en">The host presents a round-up of the latest news from across the state.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18507728_b_h10_ad_landscape.jpg" />
   </programme>
   <programme start="20261209030000 +0000" stop="20261209033000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Sangeet Safar</title>
@@ -5669,9 +5664,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209033000 +0000" stop="20261209040000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">News @ 9</title>
-    <desc lang="en">The host presents the latest news updates and developments from a range of spheres.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17107058_b_h8_aa_landscape.jpg" />
+    <title lang="en">Samachar Superfast</title>
+    <desc lang="en">The host presents the most recent news updates from around the world in quick succession.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p27638476_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261209040000 +0000" stop="20261209043000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Ground Report</title>
@@ -5684,9 +5679,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p23333632_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209050000 +0000" stop="20261209053000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Viral No Vayro</title>
-    <desc lang="en">The host discusses the latest videos that have gone viral on social media networks.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p15471703_b_h8_aa_landscape.jpg" />
+    <title lang="en">News 18 Special</title>
+    <desc lang="en">The host presents a detailed analysis of some of the major stories of the day.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p13816405_b_h8_ac_landscape.jpg" />
   </programme>
   <programme start="20261209053000 +0000" stop="20261209060000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">11 Vagya Ni 11 Khabar</title>
@@ -5714,9 +5709,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p20517437_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209080000 +0000" stop="20261209083000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Viral No Vayro</title>
-    <desc lang="en">The host discusses the latest videos that have gone viral on social media networks.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p15471703_b_h8_aa_landscape.jpg" />
+    <title lang="en">Aparadh</title>
+    <desc lang="en">The host presents the latest news and headlines on issues related to crime.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p30750307_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209083000 +0000" stop="20261209090000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Afternoon Prime Time</title>
@@ -5724,14 +5719,14 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p20517437_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209090000 +0000" stop="20261209093000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Crime Report</title>
-    <desc lang="en">The host presents various stories of crimes committed across the country.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p13535504_b_h8_aa_landscape.jpg" />
+    <title lang="en">Samachar Superfast</title>
+    <desc lang="en">The host presents the most recent news updates from around the world in quick succession.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p27638476_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261209093000 +0000" stop="20261209100000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">News @ 3</title>
-    <desc lang="en">The host presents the latest news updates and developments of the day.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p20517459_b_h8_aa_landscape.jpg" />
+    <title lang="en">3 Vagye Tanatan Samchar</title>
+    <desc lang="en">The host covers social, economic and political issues and updates on current events.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p30361072_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209100000 +0000" stop="20261209103000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Muddo Viral Che</title>
@@ -5744,14 +5739,14 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209110000 +0000" stop="20261209113000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Sur Yatra</title>
-    <desc lang="en">A comprehensive compilation of devotional songs is played back-to-back.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17605197_b_h8_aa_landscape.jpg" />
+    <title lang="en">Sangeet Safar</title>
+    <desc lang="en">A comprehensive collection of Gujarati songs by various artists is played back-to-back.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18762700_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209113000 +0000" stop="20261209120000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">News @ 5</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p17107056_b_h8_aa_landscape.jpg" />
+    <title lang="en">5 Vagye Pakki Khabar</title>
+    <desc lang="en">The host presents a detailed report about the latest news stories.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p30361073_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209120000 +0000" stop="20261209123000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Samachar Superfast</title>
@@ -5774,9 +5769,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p27638550_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209140000 +0000" stop="20261209143000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Muddo Viral Che</title>
-    <desc lang="en">The host sheds light on the news updates regarding trending topics.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p23493619_b_h8_aa_landscape.jpg" />
+    <title lang="en">Gujarat Superfast</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p15585883_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261209143000 +0000" stop="20261209150000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Ground Report</title>
@@ -5799,21 +5794,16 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p19471710_b_h8_al_landscape.jpg" />
   </programme>
   <programme start="20261209163000 +0000" stop="20261209170000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Divas Ni Top 100</title>
-    <desc lang="en">The host provides an overview of current events and important news updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p24552746_b_h8_aa_landscape.jpg" />
+    <title lang="en">Aparadh</title>
+    <desc lang="en">The host presents the latest news and headlines on issues related to crime.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p30750307_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261209170000 +0000" stop="20261209173000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Viral No Vayro</title>
     <desc lang="en">The host discusses the latest videos that have gone viral on social media networks.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p15471703_b_h8_aa_landscape.jpg" />
   </programme>
-  <programme start="20261209173000 +0000" stop="20261209180000 +0000" channel="News18Gujarati.in@SD">
-    <title lang="en">Kasumbal Dayro</title>
-    <desc lang="en">The host sheds light on an event wherein professional musicians perform spiritual songs.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18120023_b_h10_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261209180000 +0000" stop="20261209183000 +0000" channel="News18Gujarati.in@SD">
+  <programme start="20261209173000 +0000" stop="20261209183000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Kasumbal Dayro</title>
     <desc lang="en">The host sheds light on an event wherein professional musicians perform spiritual songs.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-09/143609/assets/p18120023_b_h10_aa_landscape.jpg" />
