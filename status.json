@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-12T09:45:26+00:00",
+  "updated": "2026-12-13T04:40:59+00:00",
   "channels": 28,
   "missing_upstream": [
     "WION.in@SD"
   ],
   "unreachable_from_github": [
+    "NewsCapitalGujarat.in@SD",
     "TimesNow.in@SD"
   ],
   "detail": [
@@ -102,7 +103,7 @@
       "key": "NewsCapitalGujarat.in@SD",
       "name": "News Capital Gujarat",
       "streams_available": 1,
-      "best_stream_ok": true
+      "best_stream_ok": false
     },
     {
       "key": "NewsNation.in@SD",
