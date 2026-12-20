@@ -2731,8 +2731,8 @@
     <category lang="ta">செய்தி</category>
     <category lang="te">వార్తలు</category>
     <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p27192825_b_h9_ad.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p27192825_b_h8_ab.jpg?lock=1280x720</image>
+    <icon src="https://dtli.tmsimg.com/assets/p27192825_b_h9_aa.jpg?lock=880x660" />
+    <image>https://dtli.tmsimg.com/assets/p27192825_b_h8_aa.jpg?lock=1280x720</image>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="GujaratFirst.in@SD">
     <title lang="en">Ame Gujarati</title>
@@ -2919,8 +2919,8 @@
     <category lang="ta">செய்தி</category>
     <category lang="te">వార్తలు</category>
     <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p27192825_b_h9_ad.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p27192825_b_h8_ab.jpg?lock=1280x720</image>
+    <icon src="https://dtli.tmsimg.com/assets/p27192825_b_h9_aa.jpg?lock=880x660" />
+    <image>https://dtli.tmsimg.com/assets/p27192825_b_h8_aa.jpg?lock=1280x720</image>
   </programme>
   <programme start="20261220120000 +0000" stop="20261220123000 +0000" channel="GujaratFirst.in@SD">
     <title lang="en">Tapobhumi</title>
@@ -3456,8 +3456,8 @@
     <category lang="ta">செய்தி</category>
     <category lang="te">వార్తలు</category>
     <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p27192825_b_h9_ad.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p27192825_b_h8_ab.jpg?lock=1280x720</image>
+    <icon src="https://dtli.tmsimg.com/assets/p27192825_b_h9_aa.jpg?lock=880x660" />
+    <image>https://dtli.tmsimg.com/assets/p27192825_b_h8_aa.jpg?lock=1280x720</image>
   </programme>
   <programme start="20261221060000 +0000" stop="20261221063000 +0000" channel="GujaratFirst.in@SD">
     <title lang="en">News Research</title>
@@ -3643,8 +3643,8 @@
     <category lang="ta">செய்தி</category>
     <category lang="te">వార్తలు</category>
     <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p27192825_b_h9_ad.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p27192825_b_h8_ab.jpg?lock=1280x720</image>
+    <icon src="https://dtli.tmsimg.com/assets/p27192825_b_h9_aa.jpg?lock=880x660" />
+    <image>https://dtli.tmsimg.com/assets/p27192825_b_h8_aa.jpg?lock=1280x720</image>
   </programme>
   <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="GujaratFirst.in@SD">
     <title lang="en">Tapobhumi</title>
@@ -4849,7 +4849,7 @@
   <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">NDTV Powerplay - Punjab Elections 2027</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">News</title>
@@ -4859,7 +4859,7 @@
   <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">NDTV Powerplay - Punjab Elections 2027</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">News</title>
@@ -4964,12 +4964,12 @@
   <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">NDTV Powerplay - Punjab Elections 2027</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">NDTV Powerplay - Punjab Elections 2027</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">News</title>
@@ -5333,13 +5333,13 @@
   </programme>
   <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Chakravyuh</title>
-    <desc lang="en">Four anchors grill celebrities in a tense Hindi news debate. They fire quick questions to catch lies and show the truth.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p29472343_b_h10_ab_landscape.jpg" />
+    <desc lang="en">Bringing the best in television.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p32751062_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Chakravyuh</title>
-    <desc lang="en">Four anchors grill celebrities in a tense Hindi news debate. They fire quick questions to catch lies and show the truth.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p29472343_b_h10_ab_landscape.jpg" />
+    <desc lang="en">Bringing the best in television.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p32751062_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">11 Ki Baat</title>
@@ -5378,18 +5378,18 @@
   </programme>
   <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Kushalta Ke Kadam</title>
-    <desc lang="en">Follow the campaign that aims to commend rural women who turned into expert entrepreneurs. S11 E04.</desc>
+    <desc lang="en">Follow the campaign that aims to commend rural women who turned into expert entrepreneurs. S11 E03.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p14167698_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="NDTVIndia.in@SD">
-    <title lang="en">Special Sucherita Debate</title>
-    <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <title lang="en">Special</title>
+    <desc lang="en">Bringing the best in television.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p9166493_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="NDTVIndia.in@SD">
-    <title lang="en">Special Sucherita Debate</title>
-    <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <title lang="en">Special</title>
+    <desc lang="en">Bringing the best in television.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p9166493_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">4 Ka Alarm</title>
@@ -5453,13 +5453,13 @@
   </programme>
   <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Chakravyuh</title>
-    <desc lang="en">Four anchors grill celebrities in a tense Hindi news debate. They fire quick questions to catch lies and show the truth.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p29472343_b_h10_ab_landscape.jpg" />
+    <desc lang="en">Bringing the best in television.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p32751062_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Chakravyuh</title>
-    <desc lang="en">Four anchors grill celebrities in a tense Hindi news debate. They fire quick questions to catch lies and show the truth.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p29472343_b_h10_ab_landscape.jpg" />
+    <desc lang="en">Bringing the best in television.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-20/157588/assets/p32751062_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Bharat Ki Baat Batata Hoon</title>
