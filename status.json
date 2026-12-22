@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:48:35+00:00",
+  "updated": "2026-12-22T14:21:28+00:00",
   "channels": 28,
   "missing_upstream": [
     "WION.in@SD"
@@ -95,7 +95,7 @@
     },
     {
       "key": "News24.in@SD",
-      "name": "News 24 (India)",
+      "name": "News 24",
       "streams_available": 1,
       "best_stream_ok": true
     },
