@@ -7005,190 +7005,435 @@
     <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143596/assets/p29623053_b_h8_aa_landscape.jpg" />
   </programme>
-  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="NewsX.in@SD">
+  <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223193000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="NewsNation.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261222190000 +0000" stop="20261222193000 +0000" channel="NewsX.in@SD">
+  <programme start="20261223200000 +0000" stop="20261223203000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261223203000 +0000" stop="20261223210000 +0000" channel="NewsNation.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261222193000 +0000" stop="20261222213000 +0000" channel="NewsX.in@SD">
+  <programme start="20261223210000 +0000" stop="20261223213000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261223213000 +0000" stop="20261223220000 +0000" channel="NewsNation.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261222213000 +0000" stop="20261222233000 +0000" channel="NewsX.in@SD">
+  <programme start="20261223220000 +0000" stop="20261223223000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261223223000 +0000" stop="20261223230000 +0000" channel="NewsNation.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261222233000 +0000" stop="20261223020000 +0000" channel="NewsX.in@SD">
+  <programme start="20261223230000 +0000" stop="20261223233000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261223233000 +0000" stop="20261224000000 +0000" channel="NewsNation.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224004000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Savera</title>
+    <desc lang="en">The host presents important news updates and current affairs from across the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31215497_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224004000 +0000" stop="20261224010000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Bhagyoday</title>
+    <desc lang="en">An astrologer interprets celestial movements to offer insights into life events.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p27664323_b_h10_ae_landscape.jpg" />
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224013000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Savera</title>
+    <desc lang="en">The host presents important news updates and current affairs from across the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31215497_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224013000 +0000" stop="20261224020000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Morning Breaking</title>
+    <desc lang="en">The host shares important political and socio-economic updates from across the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p15023776_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Morning Breaking</title>
+    <desc lang="en">The host shares important political and socio-economic updates from across the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p15023776_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Jungle News</title>
+    <desc lang="en">An insight into how humans and animals co-exist and fight for their survival.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29343734_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Jungle News</title>
+    <desc lang="en">An insight into how humans and animals co-exist and fight for their survival.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29343734_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Jungle News</title>
+    <desc lang="en">An insight into how humans and animals co-exist and fight for their survival.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29343734_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Battle Ground</title>
+    <desc lang="en">.</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
+  </programme>
+  <programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Badi Khabar, Badi Bahas</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p33953142_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Badi Khabar, Badi Bahas</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p33953142_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224053000 +0000" stop="20261224060000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Lie Detector Test</title>
+    <desc lang="en">The host presents correct facts of certain events, in order to spread awareness.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p18193733_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224063000 +0000" stop="20261224070000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Control Room</title>
+    <desc lang="en">The host presents an in-depth analysis of the latest news stories from around the globe.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31215518_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224070000 +0000" stop="20261224073000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Control Room</title>
+    <desc lang="en">The host presents an in-depth analysis of the latest news stories from around the globe.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31215518_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Nation 50</title>
+    <desc lang="en">The host collates and presents the most important news updates and current affairs.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31215446_b_h10_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224083000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Jungle News</title>
+    <desc lang="en">An insight into how humans and animals co-exist and fight for their survival.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29343734_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Badi Bahas</title>
+    <desc lang="en">.</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224093000 +0000" stop="20261224100000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224100000 +0000" stop="20261224103000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224103000 +0000" stop="20261224110000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Big News Breaking News</title>
+    <desc lang="en">The host covers social, economic, political issues and current events, giving key updates.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31215529_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Sawal Hai Bawal Hai</title>
+    <desc lang="en">The host invites experts to share their opinions on important issues affecting the nation.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31932319_b_h10_ac_landscape.jpg" />
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Sawal Hai Bawal Hai</title>
+    <desc lang="en">The host invites experts to share their opinions on important issues affecting the nation.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31932319_b_h10_ac_landscape.jpg" />
+  </programme>
+  <programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224130000 +0000" stop="20261224133000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Lie Detector Test</title>
+    <desc lang="en">The host presents correct facts of certain events, in order to spread awareness.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p18193733_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Lakh Take Ki Baat</title>
+    <desc lang="en">The host shares the latest political and economic news from across the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p19273609_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Jungle News</title>
+    <desc lang="en">An insight into how humans and animals co-exist and fight for their survival.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29343734_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Jungle News</title>
+    <desc lang="en">An insight into how humans and animals co-exist and fight for their survival.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29343734_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224153000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Kya Chal Raha Hai</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p32985667_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224153000 +0000" stop="20261224160000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Jo Kahunga Sach Kahunga</title>
+    <desc lang="en">The host presents an in-depth analysis of the current events and socio-political updates.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p749318_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224163000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Jo Kahunga Sach Kahunga</title>
+    <desc lang="en">The host presents an in-depth analysis of the current events and socio-political updates.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p749318_b_h10_ab_landscape.jpg" />
+  </programme>
+  <programme start="20261224163000 +0000" stop="20261224170000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">10 Baje 10 Khabar</title>
+    <desc lang="en">The host sheds light on the latest news and developments from across the region.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28378047_b_h10_ae_landscape.jpg" />
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224173000 +0000" stop="20261224180000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">Top 10 News</title>
+    <desc lang="en">The host sheds light on the top 10 news updates from all over the country.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29235706_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="NewsNation.in@SD">
+    <title lang="en">News Special</title>
+    <desc lang="en">The host provides a detailed report on matters concerning the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29623053_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="NewsX.in@SD">
+  <programme start="20261223190000 +0000" stop="20261223193000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="NewsX.in@SD">
+  <programme start="20261223193000 +0000" stop="20261223213000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="NewsX.in@SD">
+  <programme start="20261223213000 +0000" stop="20261223233000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223040000 +0000" stop="20261223043000 +0000" channel="NewsX.in@SD">
+  <programme start="20261223233000 +0000" stop="20261224020000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224053000 +0000" stop="20261224060000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224063000 +0000" stop="20261224070000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224070000 +0000" stop="20261224073000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224080000 +0000" stop="20261224083000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223113000 +0000" stop="20261223120000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224093000 +0000" stop="20261224100000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223123000 +0000" stop="20261223130000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224100000 +0000" stop="20261224103000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224103000 +0000" stop="20261224110000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223133000 +0000" stop="20261223140000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223140000 +0000" stop="20261223143000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224130000 +0000" stop="20261224133000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="NewsX.in@SD">
-    <title lang="en">Legally Speaking</title>
-    <desc lang="en">The host interacts with experts and discusses various legal developments in the country.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28827075_b_h10_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261223173000 +0000" stop="20261223183000 +0000" channel="NewsX.in@SD">
+  <programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="NewsX.in@SD">
     <title lang="en">News</title>
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-23/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224153000 +0000" channel="NewsX.in@SD">
+    <title lang="en">News</title>
+    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+  </programme>
+  <programme start="20261224153000 +0000" stop="20261224160000 +0000" channel="NewsX.in@SD">
+    <title lang="en">News</title>
+    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224163000 +0000" channel="NewsX.in@SD">
+    <title lang="en">News</title>
+    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+  </programme>
+  <programme start="20261224163000 +0000" stop="20261224170000 +0000" channel="NewsX.in@SD">
+    <title lang="en">News</title>
+    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="NewsX.in@SD">
+    <title lang="en">Policy and Politics</title>
+    <desc lang="en">The host presents the latest news from the fields of politics and economics from around the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28827089_b_h8_aa_landscape.jpg" />
+  </programme>
+  <programme start="20261224173000 +0000" stop="20261224183000 +0000" channel="NewsX.in@SD">
+    <title lang="en">News</title>
+    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-24/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
   <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Poochta Hai Bharat</title>
