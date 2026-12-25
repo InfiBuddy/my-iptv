@@ -2198,32 +2198,32 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28985590_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225183000 +0000" stop="20261225193000 +0000" channel="DDNews.in@SD">
-    <title lang="en">Samachar</title>
-    <desc lang="en">Presents the latest economic, social and political news from India and the world.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28985590_b_h8_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225203000 +0000" channel="DDNews.in@SD">
     <title lang="en">Do Took</title>
     <desc lang="en">Important figures come together to discuss political and social topics from India.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p12724434_b_h8_ac_landscape.jpg" />
   </programme>
+  <programme start="20261225193000 +0000" stop="20261225203000 +0000" channel="DDNews.in@SD">
+    <title lang="en">Decode</title>
+    <desc lang="en">Presents the latest news stories about political, economic, social and cultural issues.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p30378627_b_h8_ac_landscape.jpg" />
+  </programme>
   <programme start="20261225203000 +0000" stop="20261225213000 +0000" channel="DDNews.in@SD">
-    <title lang="en">De Code</title>
+    <title lang="en">Bharat Unplugged</title>
     <desc lang="en">.</desc>
     <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261225213000 +0000" stop="20261225223000 +0000" channel="DDNews.in@SD">
-    <title lang="en">Samachar</title>
-    <desc lang="en">Presents the latest economic, social and political news from India and the world.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28985590_b_h8_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261225223000 +0000" stop="20261225233000 +0000" channel="DDNews.in@SD">
     <title lang="en">Do Took</title>
     <desc lang="en">Important figures come together to discuss political and social topics from India.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p12724434_b_h8_ac_landscape.jpg" />
   </programme>
+  <programme start="20261225223000 +0000" stop="20261225233000 +0000" channel="DDNews.in@SD">
+    <title lang="en">Decode</title>
+    <desc lang="en">Presents the latest news stories about political, economic, social and cultural issues.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p30378627_b_h8_ac_landscape.jpg" />
+  </programme>
   <programme start="20261225233000 +0000" stop="20261226003000 +0000" channel="DDNews.in@SD">
-    <title lang="en">De Code</title>
+    <title lang="en">Bharat Unplugged</title>
     <desc lang="en">.</desc>
     <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
@@ -2265,7 +2265,7 @@
   <programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="DDNews.in@SD">
     <title lang="en">Year Ender</title>
     <desc lang="en">Special Programme.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p23760999_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="DDNews.in@SD">
     <title lang="en">News@10</title>
@@ -4804,7 +4804,7 @@
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">NDTV Lifeline Summit 2026</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34970306_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">News</title>
@@ -4877,14 +4877,14 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p30749955_b_h8_ac_landscape.jpg" />
   </programme>
   <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="NDTV24x7.in@SD">
-    <title lang="en">Nationwide@6</title>
-    <desc lang="en">The host presents news pertaining to political, social, economic and sports affairs.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p30175407_b_h10_ac_landscape.jpg" />
+    <title lang="en">The Chai Stop</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p32856372_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="NDTV24x7.in@SD">
-    <title lang="en">The India Biennale Exclusive Culture Minister Gajendra Singh</title>
-    <desc lang="en">The host engages in an insightful conversation with Gajendra Singh Shekhawat.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
+    <title lang="en">The Chai Stop</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p32856372_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">Southern View</title>
@@ -4917,14 +4917,14 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p32856372_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="NDTV24x7.in@SD">
-    <title lang="en">NDTV Indian of the Year 2026</title>
-    <desc lang="en">.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34825880_b_h10_aa_landscape.jpg" />
+    <title lang="en">News</title>
+    <desc lang="en">The host presents the latest updates pertaining to politics, economic and social news.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29697111_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="NDTV24x7.in@SD">
-    <title lang="en">NDTV Indian of the Year 2026</title>
+    <title lang="en">NDTV Lifeline Summit 2026</title>
     <desc lang="en">.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34825880_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34970306_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">News</title>
@@ -4953,12 +4953,12 @@
   </programme>
   <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">The Buck Stops Here</title>
-    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1230.</desc>
+    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1231.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31089070_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">The Buck Stops Here</title>
-    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1230.</desc>
+    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1231.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31089070_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="NDTV24x7.in@SD">
@@ -5042,9 +5042,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29697111_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="NDTV24x7.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The host presents the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29697111_b_h10_ab_landscape.jpg" />
+    <title lang="en">The Chai Stop</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p32856372_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">News</title>
@@ -5107,14 +5107,14 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p27584873_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="NDTV24x7.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The host presents the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29697111_b_h10_ab_landscape.jpg" />
+    <title lang="en">The Chai Stop</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p32856372_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="NDTV24x7.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The host presents the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29697111_b_h10_ab_landscape.jpg" />
+    <title lang="en">The Chai Stop</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p32856372_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">News</title>
@@ -5138,12 +5138,12 @@
   </programme>
   <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">The Buck Stops Here</title>
-    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1231.</desc>
+    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1232.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31089070_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">The Buck Stops Here</title>
-    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1231.</desc>
+    <desc lang="en">The host talks to prominent personalities about topical issues. S01 E1232.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31089070_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226153000 +0000" stop="20261226160000 +0000" channel="NDTV24x7.in@SD">
@@ -5152,9 +5152,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29697111_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226160000 +0000" stop="20261226163000 +0000" channel="NDTV24x7.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The host presents the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29697111_b_h10_ab_landscape.jpg" />
+    <title lang="en">The India Biennale Exclusive Culture Minister Gajendra Singh</title>
+    <desc lang="en">The host engages in an insightful conversation with Gajendra Singh Shekhawat.</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261226163000 +0000" stop="20261226170000 +0000" channel="NDTV24x7.in@SD">
     <title lang="en">News</title>
@@ -5172,9 +5172,9 @@
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29697111_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="NDTV24x7.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The host presents the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29697111_b_h10_ab_landscape.jpg" />
+    <title lang="en">NDTV AutoMate</title>
+    <desc lang="en">The host provides detailed reviews on a wide range of automobiles.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p32123276_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261224183000 +0000" stop="20261224190000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">MIC On Hai</title>
@@ -5419,242 +5419,242 @@
   <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">MIC On Hai</title>
     <desc lang="en">The host engages with young voices, exploring candid opinions and social perspectives.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31659687_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31659687_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Sponsored Show</title>
     <desc lang="en">Bringing the best in television.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p27620116_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p27620116_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Sponsored Show</title>
     <desc lang="en">Bringing the best in television.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p27620116_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p27620116_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">News NDTV India</title>
     <desc lang="en">Reporters visit the locations of breaking news and give real-time updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p12883176_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p12883176_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Sawaal India Ka</title>
     <desc lang="en">The host offers discussions on the most pressing issues facing the country.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p21539081_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p21539081_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Sawaal India Ka</title>
     <desc lang="en">The host offers discussions on the most pressing issues facing the country.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p21539081_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p21539081_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">MIC On Hai</title>
     <desc lang="en">The host engages with young voices, exploring candid opinions and social perspectives.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31659687_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31659687_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">MIC On Hai</title>
     <desc lang="en">The host engages with young voices, exploring candid opinions and social perspectives.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31659687_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31659687_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Dekh Raha Hai India</title>
     <desc lang="en">The host provides an in-depth news round-up with balanced coverage.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31087328_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31087328_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Dekh Raha Hai India</title>
     <desc lang="en">The host provides an in-depth news round-up with balanced coverage.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31087328_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31087328_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Sponsored Show</title>
     <desc lang="en">Bringing the best in television.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p27620116_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p27620116_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Sponsored Show</title>
     <desc lang="en">Bringing the best in television.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p27620116_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p27620116_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Good Morning India</title>
     <desc lang="en">The host presents the latest national and global news on a wide range of topics.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p10334002_b_h10_ac_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p10334002_b_h10_ac_landscape.jpg" />
   </programme>
   <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Good Morning India</title>
     <desc lang="en">The host presents the latest national and global news on a wide range of topics.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p10334002_b_h10_ac_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p10334002_b_h10_ac_landscape.jpg" />
   </programme>
   <programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Good Morning India</title>
     <desc lang="en">The host presents the latest national and global news on a wide range of topics.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p10334002_b_h10_ac_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p10334002_b_h10_ac_landscape.jpg" />
   </programme>
   <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Good Morning India</title>
     <desc lang="en">The host presents the latest national and global news on a wide range of topics.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p10334002_b_h10_ac_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p10334002_b_h10_ac_landscape.jpg" />
   </programme>
   <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Namaste India</title>
     <desc lang="en">The host presents information about the social, economic and political issues of the day.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31924239_b_h10_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31924239_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Namaste India</title>
     <desc lang="en">The host presents information about the social, economic and political issues of the day.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31924239_b_h10_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31924239_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Namaste India</title>
     <desc lang="en">The host presents information about the social, economic and political issues of the day.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31924239_b_h10_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31924239_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Namaste India</title>
     <desc lang="en">The host presents information about the social, economic and political issues of the day.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31924239_b_h10_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31924239_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Agenda India Ka</title>
     <desc lang="en">The host presents detailed coverage of India's top stories, analysing trends.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31653611_b_h10_aj_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31653611_b_h10_aj_landscape.jpg" />
   </programme>
   <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">1 Minute Report</title>
     <desc lang="en">The host delivers a sharp one-minute roundup of key national stories.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31085663_b_h8_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31085663_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">11 Ki Baat</title>
     <desc lang="en">The host provides the latest major updates on national and international issues.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p28706579_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28706579_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="NDTVIndia.in@SD">
-    <title lang="en">Super Shatak</title>
-    <desc lang="en">The host delivers 100 crisp headlines with speed and focus on key updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31087371_b_h8_aa_landscape.jpg" />
+    <title lang="en">NDTV Powerplay - Punjab Elections 2027</title>
+    <desc lang="en">We bring together top contenders as Punjab gears up for a crucial political contest.</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Dopeher Damdar</title>
     <desc lang="en">The host presents critical midday stories offering timely key updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31087435_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31087435_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Kushalta Ke Kadam</title>
     <desc lang="en">Follow the campaign that aims to commend rural women who turned into expert entrepreneurs. S11 E04.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p14167698_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p14167698_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">India Report</title>
     <desc lang="en">The host delivers a wide-ranging account of pressing national updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31085683_b_h8_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31085683_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">India Report</title>
     <desc lang="en">The host delivers a wide-ranging account of pressing national updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31085683_b_h8_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31085683_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="NDTVIndia.in@SD">
-    <title lang="en">Dopeher Khabar</title>
-    <desc lang="en">The host presents an afternoon bulletin with national and global updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31087365_b_h8_ab_landscape.jpg" />
+    <title lang="en">NDTV Indian of the Year 2026</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34825880_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="NDTVIndia.in@SD">
-    <title lang="en">Dhuandhar 100</title>
-    <desc lang="en">The host brings an energetic bulletin of 100 headlines with key updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31087362_b_h8_ab_landscape.jpg" />
+    <title lang="en">NDTV Indian of the Year 2026</title>
+    <desc lang="en">.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34825880_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Teen Ka Tarkash</title>
     <desc lang="en">The host provides coverage of pressing issues, offering expert opinions and insights.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p28528271_b_h10_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28528271_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Teen Ka Tarkash</title>
     <desc lang="en">The host provides coverage of pressing issues, offering expert opinions and insights.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p28528271_b_h10_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28528271_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">4 Ka Alarm</title>
     <desc lang="en">The host presents the latest information on various important issues and events.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31016030_b_h10_ac_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31016030_b_h10_ac_landscape.jpg" />
   </programme>
   <programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">4 Ka Alarm</title>
     <desc lang="en">The host presents the latest information on various important issues and events.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31016030_b_h10_ac_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31016030_b_h10_ac_landscape.jpg" />
   </programme>
   <programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Dekh Raha Hai India</title>
     <desc lang="en">The host provides an in-depth news round-up with balanced coverage.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31087328_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31087328_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Dekh Raha Hai India</title>
     <desc lang="en">The host provides an in-depth news round-up with balanced coverage.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31087328_b_h8_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31087328_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Sawaal India Ka</title>
     <desc lang="en">The host offers discussions on the most pressing issues facing the country.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p21539081_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p21539081_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Sawaal India Ka</title>
     <desc lang="en">The host offers discussions on the most pressing issues facing the country.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p21539081_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p21539081_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">News Headquarter</title>
     <desc lang="en">The host presents the latest news updates on various pressing issues across the nation.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p28963864_b_h8_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28963864_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">News Headquarter</title>
     <desc lang="en">The host presents the latest news updates on various pressing issues across the nation.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p28963864_b_h8_ab_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28963864_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">News NDTV India</title>
     <desc lang="en">Reporters visit the locations of breaking news and give real-time updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p12883176_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p12883176_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">News NDTV India</title>
     <desc lang="en">Reporters visit the locations of breaking news and give real-time updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p12883176_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p12883176_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226153000 +0000" stop="20261226160000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Bharat Ki Baat Batata Hoon</title>
     <desc lang="en">The host delivers a coverage of the nation's politics, economics and current affairs.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31063999_b_h8_ad_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31063999_b_h8_ad_landscape.jpg" />
   </programme>
   <programme start="20261226160000 +0000" stop="20261226163000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Bharat Ki Baat Batata Hoon</title>
     <desc lang="en">The host delivers a coverage of the nation's politics, economics and current affairs.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31063999_b_h8_ad_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31063999_b_h8_ad_landscape.jpg" />
   </programme>
   <programme start="20261226163000 +0000" stop="20261226170000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">News NDTV India</title>
     <desc lang="en">Reporters visit the locations of breaking news and give real-time updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p12883176_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p12883176_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226170000 +0000" stop="20261226173000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">News NDTV India</title>
     <desc lang="en">Reporters visit the locations of breaking news and give real-time updates.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p12883176_b_h10_aa_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p12883176_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Bharat Ki Baat Batata Hoon</title>
     <desc lang="en">The host delivers a coverage of the nation's politics, economics and current affairs.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31063999_b_h8_ad_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31063999_b_h8_ad_landscape.jpg" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Bharat Ki Baat Batata Hoon</title>
     <desc lang="en">The host delivers a coverage of the nation's politics, economics and current affairs.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/157588/assets/p31063999_b_h8_ad_landscape.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31063999_b_h8_ad_landscape.jpg" />
   </programme>
   <programme start="20261224183000 +0000" stop="20261224190000 +0000" channel="News18Gujarati.in@SD">
     <title lang="en">Sangeet Safar</title>
@@ -8341,7 +8341,7 @@
     <icon src="https://dtli.tmsimg.com/assets/p19782634_b_h9_aa.jpg?lock=880x660" />
     <image>https://dtli.tmsimg.com/assets/p19782634_b_h10_aa.jpg?lock=1280x720</image>
   </programme>
-  <programme start="20261225143000 +0000" stop="20261225144500 +0000" channel="RepublicBharat.in@SD">
+  <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Rashtra Sarvopari</title>
     <title lang="hi">राष्ट्र सर्वोपरि</title>
     <title lang="ta">ராஷ்ட்ர சர்வோபரி</title>
@@ -8359,7 +8359,7 @@
     <icon src="https://dtli.tmsimg.com/assets/p30584267_b_h9_aa.jpg?lock=880x660" />
     <image>https://dtli.tmsimg.com/assets/p30584267_b_h8_aa.jpg?lock=1280x720</image>
   </programme>
-  <programme start="20261225144500 +0000" stop="20261225153000 +0000" channel="RepublicBharat.in@SD">
+  <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Rashtra Sarvopari</title>
     <title lang="hi">राष्ट्र सर्वोपरि</title>
     <title lang="ta">ராஷ்ட்ர சர்வோபரி</title>
