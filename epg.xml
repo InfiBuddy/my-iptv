@@ -5460,12 +5460,12 @@
   <programme start="20261226163000 +0000" stop="20261226170000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Jeet Ki Gurantee Jinnah?</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34974599_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226170000 +0000" stop="20261226173000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Jeet Ki Gurantee Jinnah?</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34974599_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Bharat Ki Baat Batata Hoon</title>
@@ -5680,12 +5680,12 @@
   <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Jeet Ki Gurantee Jinnah?</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34974599_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Jeet Ki Gurantee Jinnah?</title>
     <desc lang="en">.</desc>
-    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34974599_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="NDTVIndia.in@SD">
     <title lang="en">Bharat Ki Baat Batata Hoon</title>
@@ -7537,2068 +7537,245 @@
     <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
     <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-26/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
   </programme>
-  <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261226190000 +0000" stop="20261226193000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261226193000 +0000" stop="20261226213000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261226213000 +0000" stop="20261226233000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261226233000 +0000" stop="20261227020000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227020000 +0000" stop="20261227023000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="NewsX.in@SD">
-    <title lang="en">The Roundtable</title>
-    <desc lang="en">The host invites various experts to discuss the various pressing issues of the nation.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28827097_b_h10_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="NewsX.in@SD">
-    <title lang="en">Legally Speaking</title>
-    <desc lang="en">The host interacts with experts and discusses various legal developments in the country.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28827075_b_h10_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261227063000 +0000" stop="20261227070000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227070000 +0000" stop="20261227073000 +0000" channel="NewsX.in@SD">
-    <title lang="en">We Women Want</title>
-    <desc lang="en">The host addresses topics and issues relevant to women across various demographics.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28827106_b_h10_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="NewsX.in@SD">
-    <title lang="en">The Roundtable</title>
-    <desc lang="en">The host invites various experts to discuss the various pressing issues of the nation.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28827097_b_h10_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227110000 +0000" stop="20261227113000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227113000 +0000" stop="20261227120000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="NewsX.in@SD">
-    <title lang="en">Long Story Short</title>
-    <desc lang="en">The host presents the top news headlines pertaining to various issues around the country.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28827081_b_h8_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261227123000 +0000" stop="20261227130000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227140000 +0000" stop="20261227143000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="NewsX.in@SD">
-    <title lang="en">The Roundtable</title>
-    <desc lang="en">The host invites various experts to discuss the various pressing issues of the nation.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28827097_b_h10_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227163000 +0000" stop="20261227170000 +0000" channel="NewsX.in@SD">
-    <title lang="en">We Women Want</title>
-    <desc lang="en">The host addresses topics and issues relevant to women across various demographics.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28827106_b_h10_aa_landscape.jpg" />
-  </programme>
-  <programme start="20261227170000 +0000" stop="20261227173000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
-  <programme start="20261227173000 +0000" stop="20261227183000 +0000" channel="NewsX.in@SD">
-    <title lang="en">News</title>
-    <desc lang="en">The hosts present the latest updates pertaining to politics, economic and social news.</desc>
-    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/2026-12-27/143624/assets/p28418553_b_h10_ah_landscape.jpg" />
-  </programme>
   <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
+    <desc lang="en">The host presents the latest updates about the political, social and economic issues of the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p18997050_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
+    <desc lang="en">The host presents the latest updates about the political, social and economic issues of the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p18997050_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Mahabharat</title>
-    <title lang="hi">महाभारत</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <desc lang="en">The host illuminates current political and economic developments, offering insights on breaking news, policy changes, market trends and other events.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता वर्तमान राजनीतिक और आर्थिक घटनाक्रमों के बारे में बता, ब्रेकिंग न्यूज़, नीतिगत परिवर्तनों, बाजार के रुझानों और अन्य घटनाओं पर जानकारी देते हैं।</desc>
-    <desc lang="ta">அரசியல் மற்றும் பொருளாதார முன்னேற்றங்கள், முக்கிய செய்திகள் மற்றும் சந்தை போக்குகள் குறித்து தொகுப்பாளர் விளக்குகிறார்.</desc>
-    <desc lang="te">ప్రస్తుత రాజకీయ, ఆర్థిక పరిణామాలను వివరిస్తూ, తాజా వార్తలు, విధాన మార్పులు, మార్కెట్ పోకడలు, ఇతర సంఘటనలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p31331691_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p31331691_b_h8_aa.jpg?lock=1280x720</image>
+    <desc lang="en">The host illuminates current political and economic developments.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31331691_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Mahabharat</title>
-    <title lang="hi">महाभारत</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <desc lang="en">The host illuminates current political and economic developments, offering insights on breaking news, policy changes, market trends and other events.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता वर्तमान राजनीतिक और आर्थिक घटनाक्रमों के बारे में बता, ब्रेकिंग न्यूज़, नीतिगत परिवर्तनों, बाजार के रुझानों और अन्य घटनाओं पर जानकारी देते हैं।</desc>
-    <desc lang="ta">அரசியல் மற்றும் பொருளாதார முன்னேற்றங்கள், முக்கிய செய்திகள் மற்றும் சந்தை போக்குகள் குறித்து தொகுப்பாளர் விளக்குகிறார்.</desc>
-    <desc lang="te">ప్రస్తుత రాజకీయ, ఆర్థిక పరిణామాలను వివరిస్తూ, తాజా వార్తలు, విధాన మార్పులు, మార్కెట్ పోకడలు, ఇతర సంఘటనలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p31331691_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p31331691_b_h8_aa.jpg?lock=1280x720</image>
+    <desc lang="en">The host illuminates current political and economic developments.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31331691_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Poochta Hai Bharat With Arnab Goswami</title>
-    <title lang="hi">पूछता है भारत विद अर्नब गोस्वामी</title>
-    <title lang="ta">பூச்தா ஹை பாரத் வித் அர்னப் கோஸ்வாமி</title>
-    <title lang="te">పూచ్తా హై భారత్ విత్ అర్నబ్ గోస్వామి</title>
-    <desc lang="en">Arnab Goswami leads high-intensity debates on national concerns, pressing guests for clear answers and exposing contradictions with relentless energy.</desc>
-    <desc lang="hi">अरनब गोस्वामी राष्ट्रीय सरोकारों पर गहन बहस का नेतृत्व करते हैं, अतिथियों से स्पष्ट उत्तर प्राप्त करने के लिए दबाव डालते हैं और अथक ऊर्जा के साथ विरोधाभासों को उजागर करते हैं।</desc>
-    <desc lang="ta">அர்னாப் கோஸ்வாமி தேசிய கவலைகள் குறித்த தீவிர விவாதங்களை நடத்தி, இடைவிடாத ஆற்றலுடன் முரண்பாடுகளை அம்பலப்படுத்துகிறார்.</desc>
-    <desc lang="te">అర్నబ్ గోస్వామి జాతీయ సమస్యలపై తీవ్రమైన చర్చలు జరుపుతారు, స్పష్టమైన సమాధానాల కోసం అతిథులను ఒత్తిడి చేస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Debate</category>
-    <category lang="te">చర్చ</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29986180_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29986180_b_h10_aa.jpg?lock=1280x720</image>
+    <desc lang="en">Arnab Goswami leads fiery debates on politics, policy and public truth.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29986180_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Poochta Hai Bharat With Arnab Goswami</title>
-    <title lang="hi">पूछता है भारत विद अर्नब गोस्वामी</title>
-    <title lang="ta">பூச்தா ஹை பாரத் வித் அர்னப் கோஸ்வாமி</title>
-    <title lang="te">పూచ్తా హై భారత్ విత్ అర్నబ్ గోస్వామి</title>
-    <desc lang="en">Arnab Goswami leads high-intensity debates on national concerns, pressing guests for clear answers and exposing contradictions with relentless energy.</desc>
-    <desc lang="hi">अरनब गोस्वामी राष्ट्रीय सरोकारों पर गहन बहस का नेतृत्व करते हैं, अतिथियों से स्पष्ट उत्तर प्राप्त करने के लिए दबाव डालते हैं और अथक ऊर्जा के साथ विरोधाभासों को उजागर करते हैं।</desc>
-    <desc lang="ta">அர்னாப் கோஸ்வாமி தேசிய கவலைகள் குறித்த தீவிர விவாதங்களை நடத்தி, இடைவிடாத ஆற்றலுடன் முரண்பாடுகளை அம்பலப்படுத்துகிறார்.</desc>
-    <desc lang="te">అర్నబ్ గోస్వామి జాతీయ సమస్యలపై తీవ్రమైన చర్చలు జరుపుతారు, స్పష్టమైన సమాధానాల కోసం అతిథులను ఒత్తిడి చేస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Debate</category>
-    <category lang="te">చర్చ</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29986180_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29986180_b_h10_aa.jpg?lock=1280x720</image>
+    <desc lang="en">Arnab Goswami leads fiery debates on politics, policy and public truth.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29986180_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Mahabharat</title>
-    <title lang="hi">महाभारत</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <desc lang="en">The host illuminates current political and economic developments, offering insights on breaking news, policy changes, market trends and other events.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता वर्तमान राजनीतिक और आर्थिक घटनाक्रमों के बारे में बता, ब्रेकिंग न्यूज़, नीतिगत परिवर्तनों, बाजार के रुझानों और अन्य घटनाओं पर जानकारी देते हैं।</desc>
-    <desc lang="ta">அரசியல் மற்றும் பொருளாதார முன்னேற்றங்கள், முக்கிய செய்திகள் மற்றும் சந்தை போக்குகள் குறித்து தொகுப்பாளர் விளக்குகிறார்.</desc>
-    <desc lang="te">ప్రస్తుత రాజకీయ, ఆర్థిక పరిణామాలను వివరిస్తూ, తాజా వార్తలు, విధాన మార్పులు, మార్కెట్ పోకడలు, ఇతర సంఘటనలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p31331691_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p31331691_b_h8_aa.jpg?lock=1280x720</image>
+    <desc lang="en">The host illuminates current political and economic developments.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31331691_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Mahabharat</title>
-    <title lang="hi">महाभारत</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <desc lang="en">The host illuminates current political and economic developments, offering insights on breaking news, policy changes, market trends and other events.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता वर्तमान राजनीतिक और आर्थिक घटनाक्रमों के बारे में बता, ब्रेकिंग न्यूज़, नीतिगत परिवर्तनों, बाजार के रुझानों और अन्य घटनाओं पर जानकारी देते हैं।</desc>
-    <desc lang="ta">அரசியல் மற்றும் பொருளாதார முன்னேற்றங்கள், முக்கிய செய்திகள் மற்றும் சந்தை போக்குகள் குறித்து தொகுப்பாளர் விளக்குகிறார்.</desc>
-    <desc lang="te">ప్రస్తుత రాజకీయ, ఆర్థిక పరిణామాలను వివరిస్తూ, తాజా వార్తలు, విధాన మార్పులు, మార్కెట్ పోకడలు, ఇతర సంఘటనలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p31331691_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p31331691_b_h8_aa.jpg?lock=1280x720</image>
+    <desc lang="en">The host illuminates current political and economic developments.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31331691_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
+    <desc lang="en">The host presents the latest updates about the political, social and economic issues of the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p18997050_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
+    <desc lang="en">The host presents the latest updates about the political, social and economic issues of the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p18997050_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Poochta Hai Bharat With Arnab Goswami</title>
-    <title lang="hi">पूछता है भारत विद अर्नब गोस्वामी</title>
-    <title lang="ta">பூச்தா ஹை பாரத் வித் அர்னப் கோஸ்வாமி</title>
-    <title lang="te">పూచ్తా హై భారత్ విత్ అర్నబ్ గోస్వామి</title>
-    <desc lang="en">Arnab Goswami leads high-intensity debates on national concerns, pressing guests for clear answers and exposing contradictions with relentless energy.</desc>
-    <desc lang="hi">अरनब गोस्वामी राष्ट्रीय सरोकारों पर गहन बहस का नेतृत्व करते हैं, अतिथियों से स्पष्ट उत्तर प्राप्त करने के लिए दबाव डालते हैं और अथक ऊर्जा के साथ विरोधाभासों को उजागर करते हैं।</desc>
-    <desc lang="ta">அர்னாப் கோஸ்வாமி தேசிய கவலைகள் குறித்த தீவிர விவாதங்களை நடத்தி, இடைவிடாத ஆற்றலுடன் முரண்பாடுகளை அம்பலப்படுத்துகிறார்.</desc>
-    <desc lang="te">అర్నబ్ గోస్వామి జాతీయ సమస్యలపై తీవ్రమైన చర్చలు జరుపుతారు, స్పష్టమైన సమాధానాల కోసం అతిథులను ఒత్తిడి చేస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Debate</category>
-    <category lang="te">చర్చ</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29986180_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29986180_b_h10_aa.jpg?lock=1280x720</image>
+    <desc lang="en">Arnab Goswami leads fiery debates on politics, policy and public truth.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29986180_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Poochta Hai Bharat With Arnab Goswami</title>
-    <title lang="hi">पूछता है भारत विद अर्नब गोस्वामी</title>
-    <title lang="ta">பூச்தா ஹை பாரத் வித் அர்னப் கோஸ்வாமி</title>
-    <title lang="te">పూచ్తా హై భారత్ విత్ అర్నబ్ గోస్వామి</title>
-    <desc lang="en">Arnab Goswami leads high-intensity debates on national concerns, pressing guests for clear answers and exposing contradictions with relentless energy.</desc>
-    <desc lang="hi">अरनब गोस्वामी राष्ट्रीय सरोकारों पर गहन बहस का नेतृत्व करते हैं, अतिथियों से स्पष्ट उत्तर प्राप्त करने के लिए दबाव डालते हैं और अथक ऊर्जा के साथ विरोधाभासों को उजागर करते हैं।</desc>
-    <desc lang="ta">அர்னாப் கோஸ்வாமி தேசிய கவலைகள் குறித்த தீவிர விவாதங்களை நடத்தி, இடைவிடாத ஆற்றலுடன் முரண்பாடுகளை அம்பலப்படுத்துகிறார்.</desc>
-    <desc lang="te">అర్నబ్ గోస్వామి జాతీయ సమస్యలపై తీవ్రమైన చర్చలు జరుపుతారు, స్పష్టమైన సమాధానాల కోసం అతిథులను ఒత్తిడి చేస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Debate</category>
-    <category lang="te">చర్చ</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29986180_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29986180_b_h10_aa.jpg?lock=1280x720</image>
+    <desc lang="en">Arnab Goswami leads fiery debates on politics, policy and public truth.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29986180_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Good Morning Bharat</title>
-    <title lang="hi">गुड मॉर्निंग भारत</title>
-    <title lang="ta">குட் மார்னிங் பாரத்</title>
-    <title lang="te">గుడ్ మార్నింగ్ భారత్</title>
-    <desc lang="en">The host presents a sharp overview of India's top headlines, offering key insights into key political shifts, economic updates and social developments shaping the day.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता देश की सामाजिक, आर्थिक और राजनीतिक कहानियों से संबंधित नवीनतम समाचारों और हालिया अपडेट प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">நாட்டின் சமூக, பொருளாதார மற்றும் அரசியல் கதைகள் தொடர்பான சமீபத்திய செய்திகள் மற்றும் சமீபத்திய புதுப்பிப்புகள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత దేశవ్యాప్తపు సామాజిక, ఆర్ధిక, రాజకీయ రంగాలకు సంబంధించిన తాజా వార్తా విశేషాలు, ఇతర పరిణామాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p27194893_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p27194893_b_h8_ab.jpg?lock=1280x720</image>
+    <title lang="en">Bharat Ki Nayi Subah</title>
+    <desc lang="en">.</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
   </programme>
   <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Khabrein Superfat / 2 Min Dunia</title>
-    <title lang="hi">ख़बरें सुपरफास्ट / 2 मिनट दुनिया</title>
-    <title lang="ta">கப்ரேன் சூப்பர்ஃபாஸ்ட் / 2 மின் துனியா</title>
-    <title lang="te">ఖబ్రెన్ సూపర్‌ఫాస్ట్ / 2 మినిట్స్ దునియా</title>
-    <desc lang="en">The host presents the latest political, social, sports and economic news updates and speaks about the recent developments from around the world.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता नवीनतम राजनीतिक, सामाजिक, खेल और आर्थिक समाचारों के अपडेट प्रस्तुत करते हैं और विश्वभर के हालिया घटनाक्रमों पर चर्चा करते हैं।</desc>
-    <desc lang="ta">சமீபத்திய அரசியல், சமூக, விளையாட்டு மற்றும் பொருளாதார செய்திகள் மற்றும் உலகெங்கிலுமிருந்து சமீபத்திய முன்னேற்றங்கள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత రాజకీయ, సామాజిక, క్రీడలు, ఆర్థిక వార్తల విశేషాలను అందిస్తారు, ప్రపంచవ్యాప్తపు ఇటీవలి పరిణామాలపై మాట్లాడతారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Documentary</category>
-    <category lang="hi">डॉक्यूमेंट्री</category>
-    <category lang="ta">ஆவணப்படம்</category>
-    <category lang="te">డాక్యుమెంటరీ</category>
-    <category lang="mr">माहितीपट</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393169_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393169_b_h8_ab.jpg?lock=1280x720</image>
+    <title lang="en">Raftaar 100</title>
+    <desc lang="en">The host sheds light on the latest news updates and developments happening in India.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p20819039_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Jaag Utha Bharat</title>
-    <title lang="hi">जाग उठा भारत</title>
-    <title lang="ta">ஜாக் உட்டா பாரத்</title>
-    <title lang="te">జాగ్ ఉఠా భారత్</title>
-    <desc lang="en">The host provides an extensive analysis of the latest developments in a range of key issues affecting the country and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता देश और दुनिया पर असर डालने वाले कई अहम मुद्दों से जुड़ी ताज़ा घटनाओं का विस्तार से विश्लेषण करते हैं।</desc>
-    <desc lang="ta">நாட்டையும் உலகையும் பாதிக்கும் முக்கிய பிரச்சினைகளின் வரம்பில் சமீபத்திய முன்னேற்றங்கள் பற்றிய பகுப்பாய்வை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393162_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393162_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">Bharat Ki Nayi Subah</title>
+    <desc lang="en">.</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
   </programme>
   <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Jaag Utha Bharat</title>
-    <title lang="hi">जाग उठा भारत</title>
-    <title lang="ta">ஜாக் உட்டா பாரத்</title>
-    <title lang="te">జాగ్ ఉఠా భారత్</title>
-    <desc lang="en">The host provides an extensive analysis of the latest developments in a range of key issues affecting the country and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता देश और दुनिया पर असर डालने वाले कई अहम मुद्दों से जुड़ी ताज़ा घटनाओं का विस्तार से विश्लेषण करते हैं।</desc>
-    <desc lang="ta">நாட்டையும் உலகையும் பாதிக்கும் முக்கிய பிரச்சினைகளின் வரம்பில் சமீபத்திய முன்னேற்றங்கள் பற்றிய பகுப்பாய்வை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393162_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393162_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">Bharat Ki Nayi Subah</title>
+    <desc lang="en">.</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/9CE98AA579D90C681DE573A1779AA5A724B1834C1.jpg" />
   </programme>
   <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Samay Sanyog: Astro Show</title>
-    <title lang="hi">समय संयोग: एस्ट्रो शो</title>
-    <title lang="ta">சமைய் சன்யோக்: அஸ்ட்ரோ ஷோ</title>
-    <title lang="te">సమయ్ సంయోగ్: ఆస్ట్రో షో</title>
-    <desc lang="en">An eminent astrologer gives a comprehensive insight into the planetary positions and makes predictions for various zodiac signs.</desc>
-    <desc lang="hi">एक प्रख्यात ज्योतिषी ग्रहों की स्थिति का विस्तृत विश्लेषण करते हैं और विभिन्न राशियों के लिए भविष्यवाणियां करते हैं।</desc>
-    <desc lang="ta">பிரபல ஜோதிடர் கிரக நிலைகளை பற்றிய விரிவான பார்வையை அளிப்பதோடு, பல்வேறு இராசி அறிகுறிகளுக்கான கணிப்புகளை வழங்குகிறார்.</desc>
-    <desc lang="te">ఒక జ్యోతిష్కుడు వివిధ రాశుల వారిపై గ్రహాల ప్రభావాన్ని అధ్యయనం చేసి, వాటికి తగిన సూచనలు, పరిహారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Documentary</category>
-    <category lang="hi">डॉक्यूमेंट्री</category>
-    <category lang="ta">ஆவணப்படம்</category>
-    <category lang="te">డాక్యుమెంటరీ</category>
-    <category lang="mr">माहितीपट</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28514132_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28514132_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">30 Second, 30 Khabrein</title>
+    <desc lang="en">The host presents the top 30 important headlines and major updates in the country.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p30899696_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Raftaar 100</title>
-    <title lang="hi">रफ्तार 100</title>
-    <title lang="ta">ரஃப்தார் 100</title>
-    <title lang="te">రఫ్తార్ 100</title>
-    <desc lang="en">The host sheds light on the latest updates and developments pertaining to politics, economic, sports and entertainment news happening in India.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता भारत में घटित हो रही राजनीति, अर्थव्यवस्था, खेल और मनोरंजन से संबंधित नवीनतम अपडेट और घटनाक्रमों के बारे में बताते हैं।</desc>
-    <desc lang="ta">இந்தியாவில் நடக்கும் அரசியல், பொருளாதாரம், விளையாட்டு மற்றும் பொழுதுபோக்கு செய்திகள் தொடர்பான விளக்கம்.</desc>
-    <desc lang="te">వ్యాఖ్యాత దేశంలో జరుగుతున్న రాజకీయాలు, ఆర్థిక, క్రీడలు, వినోద వార్తలకు సంబంధించిన తాజా విశేషాలు, పరిణామాలపై వివరిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p20819039_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p20819039_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">Bullet 100</title>
+    <desc lang="en">The host presents a detailed coverage of the latest news from across the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p18670507_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">9 Baje Ki Baat</title>
+    <desc lang="en">.</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Bullet 100</title>
-    <title lang="hi">बुलेट 100</title>
-    <title lang="ta">புல்லட் 100</title>
-    <title lang="te">బుల్లెట్ 100</title>
-    <desc lang="en">The host presents a comprehensive and detailed coverage of the latest news and developments, domestically and internationally.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता देश और विदेश की ताज़ा ख़बरों और घटनाक्रमों की व्यापक और विस्तृत कवरेज पेश करते हैं।</desc>
-    <desc lang="ta">உள்நாட்டிலும் சர்வதேச அளவிலும் சமீபத்திய செய்திகள் மற்றும் முன்னேற்றங்கள் பற்றிய விரிவான தகவல்களை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, అంతర్జాతీయ రంగాలకు చెందిన తాజా వార్తా విశేషాలు, పరిణామాలపై వివరణాత్మక నివేదిక అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18670507_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18670507_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">9 Baje Ki Baat</title>
+    <desc lang="en">.</desc>
+    <icon src="http://imagestataplay.whatsonindia.com/dasimages/genreimage/landscape/1280x720/BF876F2EE0D41EE20F2F9D397D938190CCA6A6CE8.jpg" />
   </programme>
   <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Live &amp; Breaking / 2 Min Bharat</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 2 मिनट भारत</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 2 மினிட் பாரத்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 2 మినిట్స్ భారత్</title>
-    <desc lang="en">The host presents the latest live news updates; the host sheds light on top news stories from across the nation and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता ताज़ा समाचार सुर्खियां प्रस्तुत करते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता देश और दुनिया भर की अहम ख़बरों पर प्रकाश डालते हैं।</desc>
-    <desc lang="ta">செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; நாடு மற்றும் உலகம் முழுவதிலும் உள்ள முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత, తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత జాతీయ, అంతర్జాతీయ ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393179_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393179_b_h8_ab.jpg?lock=1280x720</image>
+    <desc lang="en">The host sheds light on top news stories from across the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28393179_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking / 5 Mein 25</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 5 में 25</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 5 மெய்ன் 25</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 5 మే 25</title>
-    <desc lang="en">The host sheds light on the latest news and updates from across the world, live; the host presents the top 25 news stories.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता दुनिया भर की ताज़ा ख़बरों और घटनाक्रमों पर जानकारी देते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता टॉप 25 समाचार सुर्खियां प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">நாடு மற்றும் உலகம் முழுவதிலும் இருந்து செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; இருபத்தி ஐந்து முக்கிய செய்திகள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత 25 ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393184_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393184_b_h8_ab.jpg?lock=1280x720</image>
+    <title lang="en">Live &amp; Breaking</title>
+    <desc lang="en">The host presents the latest updates on social, economic and political issues, live.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29266666_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
+    <desc lang="en">The host presents the latest updates on social, economic and political issues, live.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29266666_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking / 5 Mein 25</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 5 में 25</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 5 மெய்ன் 25</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 5 మే 25</title>
-    <desc lang="en">The host sheds light on the latest news and updates from across the world, live; the host presents the top 25 news stories.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता दुनिया भर की ताज़ा ख़बरों और घटनाक्रमों पर जानकारी देते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता टॉप 25 समाचार सुर्खियां प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">நாடு மற்றும் உலகம் முழுவதிலும் இருந்து செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; இருபத்தி ஐந்து முக்கிய செய்திகள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత 25 ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393184_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393184_b_h8_ab.jpg?lock=1280x720</image>
+    <title lang="en">Youth Summit</title>
+    <desc lang="en">Eminent personalities meet for discussions in a summit designed for young people.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p33068073_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking / 2 Min Bharat</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 2 मिनट भारत</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 2 மினிட் பாரத்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 2 మినిట్స్ భారత్</title>
-    <desc lang="en">The host presents the latest live news updates; the host sheds light on top news stories from across the nation and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता ताज़ा समाचार सुर्खियां प्रस्तुत करते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता देश और दुनिया भर की अहम ख़बरों पर प्रकाश डालते हैं।</desc>
-    <desc lang="ta">செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; நாடு மற்றும் உலகம் முழுவதிலும் உள்ள முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత, తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత జాతీయ, అంతర్జాతీయ ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393179_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393179_b_h8_ab.jpg?lock=1280x720</image>
+    <title lang="en">Big Exclusive</title>
+    <desc lang="en">The host sheds light on the latest news and developments from across the region.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31788250_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">7 Mein 70</title>
-    <title lang="hi">7 में 70</title>
-    <title lang="ta">7 மெய்ன் 70</title>
-    <title lang="te">7 మె 70</title>
-    <desc lang="en">The host presents the 70 most important news stories in seven minutes, covering the latest updates from the country's social, political and economic environment.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता सात मिनट में देश के सामाजिक, राजनीतिक और आर्थिक मुद्दों से जुड़ी ताज़ा जानकारी के साथ 70 सबसे अहम ख़बरें पेश करते हैं।</desc>
-    <desc lang="ta">நாடு மற்றும் உலகம் முழுவதிலுமிருந்து அரசியல், சமூக, பொருளாதாரம் தொடர்பான எழுபது முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచవ్యాప్తపు రాజకీయ, సామాజిక, ఆర్ధిక, క్రీడా రంగాలకు చెందిన 70 ప్రధాన వార్తా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393155_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393155_b_h8_ab.jpg?lock=1280x720</image>
+    <title lang="en">Raftaar 100</title>
+    <desc lang="en">The host sheds light on the latest news updates and developments happening in India.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p20819039_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
+    <desc lang="en">The host presents the latest updates on social, economic and political issues, live.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29266666_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">5 Mein 25 / Aastha Ka Mahakumbh</title>
-    <title lang="hi">5 में 25 / आस्था का महाकुंभ</title>
-    <title lang="ta">5 மெய்ன் 25 / ஆஸ்தா கா மஹாகும்ப்</title>
-    <title lang="te">5 మే 25 / ఆస్థా కా మహాకుంభ్</title>
-    <desc lang="en">The anchor delivers the top news stories of the week; the host covers the latest updates on Kumbh Mela, a major Hindu pilgrimage.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता हफ़्ते की अहम ख़बरें बताते हैं; प्रस्तुतकर्ता हिंदुओं के एक बड़े तीर्थ-स्थल, कुंभ मेले से जुड़ी ताज़ा जानकारी देते हैं।</desc>
-    <desc lang="ta">வாரத்தின் முக்கிய செய்திகள்; ஒரு முக்கிய இந்து புனித யாத்திரையான கும்பமேளா பற்றிய சமீபத்திய புதுப்பிப்புகள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత వారంలోని అగ్ర వార్తలను అందిస్తారు; వ్యాఖ్యాత హిందూ తీర్థయాత్ర అయిన కుంభమేళా గురించి తాజా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Religious</category>
-    <category lang="hi">धार्मिक</category>
-    <category lang="ta">மதம் சார்ந்த</category>
-    <category lang="te">మతపరమైన</category>
-    <category lang="mr">धार्मिक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266667_b_h9_ac.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266667_b_h8_ac.jpg?lock=1280x720</image>
+    <title lang="en">Live &amp; Breaking</title>
+    <desc lang="en">The host presents the latest updates on social, economic and political issues, live.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29266666_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Dopahar Dhamaka Special</title>
-    <title lang="hi">दोपहर धमाका</title>
-    <title lang="ta">தோபஹார் தமாகா</title>
-    <title lang="te">దోపహర్ ధమాకా</title>
-    <desc lang="en">The host presents the latest updates pertaining to the current socio-political and economic issues of the day across the nation.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता देश भर में आज के सामाजिक-राजनीतिक और आर्थिक मुद्दों से जुड़ी ताज़ा जानकारी पेश करते हैं।</desc>
-    <desc lang="ta">நாடு முழுவதும் அன்றைய தின சமூக-அரசியல் மற்றும் பொருளாதாரம் தொடர்பான சமீபத்திய புதுப்பிப்புகளை தொகுப்பாளர் வழங்குகிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత దేశంలోని ఈనాటి సామాజిక-రాజకీయ, ఆర్థిక విషయాలకు సంబంధించిన తాజా వార్తా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p656433_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p656433_b_h8_ab.jpg?lock=1280x720</image>
+    <title lang="en">Live &amp; Breaking</title>
+    <desc lang="en">The host presents the latest updates on social, economic and political issues, live.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29266666_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">7 Mein 70</title>
-    <title lang="hi">7 में 70</title>
-    <title lang="ta">7 மெய்ன் 70</title>
-    <title lang="te">7 మె 70</title>
-    <desc lang="en">The host presents the 70 most important news stories in seven minutes, covering the latest updates from the country's social, political and economic environment.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता सात मिनट में देश के सामाजिक, राजनीतिक और आर्थिक मुद्दों से जुड़ी ताज़ा जानकारी के साथ 70 सबसे अहम ख़बरें पेश करते हैं।</desc>
-    <desc lang="ta">நாடு மற்றும் உலகம் முழுவதிலுமிருந்து அரசியல், சமூக, பொருளாதாரம் தொடர்பான எழுபது முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచవ్యాప్తపు రాజకీయ, సామాజిక, ఆర్ధిక, క్రీడా రంగాలకు చెందిన 70 ప్రధాన వార్తా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393155_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393155_b_h8_ab.jpg?lock=1280x720</image>
+    <title lang="en">R. Tech Show</title>
+    <desc lang="en">The host shares technological news, gadget reviews, and leaders' expert insights.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p34031280_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Live &amp; Breaking / 2 Min Bharat</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 2 मिनट भारत</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 2 மினிட் பாரத்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 2 మినిట్స్ భారత్</title>
-    <desc lang="en">The host presents the latest live news updates; the host sheds light on top news stories from across the nation and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता ताज़ा समाचार सुर्खियां प्रस्तुत करते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता देश और दुनिया भर की अहम ख़बरों पर प्रकाश डालते हैं।</desc>
-    <desc lang="ta">செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; நாடு மற்றும் உலகம் முழுவதிலும் உள்ள முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత, తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత జాతీయ, అంతర్జాతీయ ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393179_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393179_b_h8_ab.jpg?lock=1280x720</image>
+    <desc lang="en">The host sheds light on top news stories from across the nation and the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p28393179_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
+    <desc lang="en">The host presents the latest updates on social, economic and political issues, live.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29266666_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Rajdhani Ka Rann</title>
-    <title lang="hi">राजधानी का रण</title>
-    <title lang="ta">ராஜ்தானி கா ரன்</title>
-    <title lang="te">రాజధాని క రణ్</title>
-    <desc lang="en">The host sheds light on the strategies of the candidates as well as the various political parties competing for power in the 2025 elections in Delhi.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिल्ली में 2025 के चुनावों में सत्ता के लिए मुकाबला कर रहे उम्मीदवारों और अलग-अलग राजनीतिक पार्टियों की रणनीतियों पर रोशनी डालते हैं।</desc>
-    <desc lang="ta">டெல்லியில் 2025 தேர்தலில் போட்டியிடும் வேட்பாளர்கள் மற்றும் அரசியல் கட்சிகளின் உத்திகளை விளக்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత 2025 ఢిల్లీ ఎన్నికలలో అధికారం కోసం పోటీపడే అభ్యర్థులు, రాజకీయ పార్టీల వ్యూహాల గురించి వివరిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29262692_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29262692_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">Live &amp; Breaking</title>
+    <desc lang="en">The host presents the latest updates on social, economic and political issues, live.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29266666_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">Raftaar 100</title>
+    <desc lang="en">The host sheds light on the latest news updates and developments happening in India.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p20819039_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Prahar</title>
-    <title lang="hi">प्रहार</title>
-    <title lang="ta">ப்ரஹார்</title>
-    <title lang="te">ప్రహార్</title>
-    <desc lang="en">The host sheds light on several important and brewing issues of public interest in a detailed but simple and easy-to-understand manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सरल और आसान शब्दों में जनहित के कई महत्वपूर्ण और उभरते मुद्दों पर विस्तृत जानकारी प्रदान करते हैं।</desc>
-    <desc lang="ta">பொது நலன் சார்ந்த பல முக்கியமான மற்றும் சுவாரஸ்யமான பிரச்சினைகளை தொகுப்பாளர் விரிவாகவும், எளிமையாகவும் விளக்குகிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రజా ఆసక్తికి సంబంధించిన అనేక ముఖ్యమైన సమస్యల గురించి సులభంగా అర్థం చేసుకునే పద్ధతిలో తెలియజేస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p13797239_b_h9_ac.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p13797239_b_h8_ac.jpg?lock=1280x720</image>
+    <title lang="en">Master Stroke</title>
+    <desc lang="en">The host presents a detailed report of the latest news stories from around the region.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29739673_b_h8_ac_landscape.jpg" />
   </programme>
   <programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Prahar</title>
-    <title lang="hi">प्रहार</title>
-    <title lang="ta">ப்ரஹார்</title>
-    <title lang="te">ప్రహార్</title>
-    <desc lang="en">The host sheds light on several important and brewing issues of public interest in a detailed but simple and easy-to-understand manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सरल और आसान शब्दों में जनहित के कई महत्वपूर्ण और उभरते मुद्दों पर विस्तृत जानकारी प्रदान करते हैं।</desc>
-    <desc lang="ta">பொது நலன் சார்ந்த பல முக்கியமான மற்றும் சுவாரஸ்யமான பிரச்சினைகளை தொகுப்பாளர் விரிவாகவும், எளிமையாகவும் விளக்குகிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రజా ఆసక్తికి సంబంధించిన అనేక ముఖ్యమైన సమస్యల గురించి సులభంగా అర్థం చేసుకునే పద్ధతిలో తెలియజేస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p13797239_b_h9_ac.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p13797239_b_h8_ac.jpg?lock=1280x720</image>
+    <title lang="en">Master Stroke</title>
+    <desc lang="en">The host presents a detailed report of the latest news stories from around the region.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29739673_b_h8_ac_landscape.jpg" />
   </programme>
   <programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Mahabharatha</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <title lang="mr">महाभारत</title>
-    <desc lang="en">A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.</desc>
-    <desc lang="hi">हस्तिनापुर के सिंहासन के लिए कुरु वंश के उत्तराधिकारी कौरव और पांडव एक राजवंशीय संघर्ष के कारण कुरुक्षेत्र के युद्ध में उतरते हैं।</desc>
-    <desc lang="ta">ஹஸ்தினாபுரின் சிம்மாசனத்திற்காக குரு குல வம்சங்களான கௌரவர்கள் மற்றும் பாண்டவர்களுக்கு இடையேயான குருஷேத்திர போர்.</desc>
-    <desc lang="te">హస్తినాపురం సింహాసనం కోసం కురువంశస్తులైన కౌరవులకు, పాండవులకు మధ్య జరిగిన పోరాటం కురుక్షేత్ర యుద్ధానికి దారితీస్తుంది.</desc>
-    <desc lang="mr">हस्तिनापूरच्या सिंहासनासाठी कुरु कुळातील कौरव व पांडवांमधील घराणेशाहीच्या वादामुळे कुरुक्षेत्राचे युद्ध होते.</desc>
-    <credits>
-      <director>Mukesh Kumar Singh</director>
-      <director>Amarprith G</director>
-      <director>Amar Preet Chhabra</director>
-      <director>Kamal Monga</director>
-      <director>Siddharth Anand Kumar</director>
-      <director>Loknath Pandey</director>
-      <actor>Pooja Sharma</actor>
-      <actor>Saurabh Raj Jain</actor>
-      <actor>Nissar Khan</actor>
-      <actor>Rohit Bhardwaj</actor>
-      <actor>Arav Chowdhary</actor>
-      <actor>Lavanya Bhardwaj</actor>
-      <actor>Vin Rana</actor>
-      <actor>Shaheer Sheikh</actor>
-      <actor>Praneet Bhat</actor>
-      <actor>Shafaq Naaz</actor>
-      <actor>Thakur Anoop Singh</actor>
-      <actor>Aham Sharma</actor>
-      <actor>Riya Deepsi</actor>
-      <actor>Arpit Ranka</actor>
-      <actor>Nirbhay Wadhwa</actor>
-      <producer>Gayatri Gill</producer>
-      <producer>Siddharth Kumar Tewary</producer>
-      <producer>Rahul Kumar Tewary</producer>
-    </credits>
-    <date>20000101</date>
-    <category lang="en">Historical drama</category>
-    <category lang="hi">ऐतिहासिक नाटक</category>
-    <category lang="ta">வரலாற்று நாடகம்</category>
-    <category lang="te">చరిత్రాత్మక నాటకం</category>
-    <category lang="mr">ऐतिहासिक नाटक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10189213_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p10189213_b_h10_ab.jpg?lock=1280x720</image>
+    <title lang="en">Mahabharat</title>
+    <desc lang="en">The host illuminates current political and economic developments.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31331691_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Mahabharatha</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <title lang="mr">महाभारत</title>
-    <desc lang="en">A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.</desc>
-    <desc lang="hi">हस्तिनापुर के सिंहासन के लिए कुरु वंश के उत्तराधिकारी कौरव और पांडव एक राजवंशीय संघर्ष के कारण कुरुक्षेत्र के युद्ध में उतरते हैं।</desc>
-    <desc lang="ta">ஹஸ்தினாபுரின் சிம்மாசனத்திற்காக குரு குல வம்சங்களான கௌரவர்கள் மற்றும் பாண்டவர்களுக்கு இடையேயான குருஷேத்திர போர்.</desc>
-    <desc lang="te">హస్తినాపురం సింహాసనం కోసం కురువంశస్తులైన కౌరవులకు, పాండవులకు మధ్య జరిగిన పోరాటం కురుక్షేత్ర యుద్ధానికి దారితీస్తుంది.</desc>
-    <desc lang="mr">हस्तिनापूरच्या सिंहासनासाठी कुरु कुळातील कौरव व पांडवांमधील घराणेशाहीच्या वादामुळे कुरुक्षेत्राचे युद्ध होते.</desc>
-    <credits>
-      <director>Mukesh Kumar Singh</director>
-      <director>Amarprith G</director>
-      <director>Amar Preet Chhabra</director>
-      <director>Kamal Monga</director>
-      <director>Siddharth Anand Kumar</director>
-      <director>Loknath Pandey</director>
-      <actor>Pooja Sharma</actor>
-      <actor>Saurabh Raj Jain</actor>
-      <actor>Nissar Khan</actor>
-      <actor>Rohit Bhardwaj</actor>
-      <actor>Arav Chowdhary</actor>
-      <actor>Lavanya Bhardwaj</actor>
-      <actor>Vin Rana</actor>
-      <actor>Shaheer Sheikh</actor>
-      <actor>Praneet Bhat</actor>
-      <actor>Shafaq Naaz</actor>
-      <actor>Thakur Anoop Singh</actor>
-      <actor>Aham Sharma</actor>
-      <actor>Riya Deepsi</actor>
-      <actor>Arpit Ranka</actor>
-      <actor>Nirbhay Wadhwa</actor>
-      <producer>Gayatri Gill</producer>
-      <producer>Siddharth Kumar Tewary</producer>
-      <producer>Rahul Kumar Tewary</producer>
-    </credits>
-    <date>20000101</date>
-    <category lang="en">Historical drama</category>
-    <category lang="hi">ऐतिहासिक नाटक</category>
-    <category lang="ta">வரலாற்று நாடகம்</category>
-    <category lang="te">చరిత్రాత్మక నాటకం</category>
-    <category lang="mr">ऐतिहासिक नाटक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10189213_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p10189213_b_h10_ab.jpg?lock=1280x720</image>
+    <title lang="en">Mahabharat</title>
+    <desc lang="en">The host illuminates current political and economic developments.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p31331691_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Poochta Hai Bharat -- Ground Zero Se</title>
-    <title lang="hi">पूछता है भारत</title>
-    <title lang="ta">பூச்தா ஹை பாரத்</title>
-    <title lang="te">పూచ్తా హై భారత్</title>
-    <desc lang="en">The host invites prominent personalities for a discussion on the latest political events and developments in the country.</desc>
-    <desc lang="hi">कार्यक्रम के प्रस्तुतकर्ता देश की नवीनतम राजनीतिक घटनाओं और विकास पर चर्चा के लिए प्रमुख हस्तियों को आमंत्रित करते हैं।</desc>
-    <desc lang="ta">அரசியல் நிகழ்வுகள் மற்றும் முன்னேற்றங்கள் குறித்த கலந்துரையாடலுக்கு முக்கிய பிரமுகர்களை தொகுப்பாளர் அழைக்கிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత రాజకీయ నాయకులు, సామాజిక కార్యకర్తలు, నిపుణులతో దేశంలోని వివిధ సమస్యల గురించి చర్చించి, విశ్లేషిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p19782634_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p19782634_b_h10_aa.jpg?lock=1280x720</image>
+    <title lang="en">Poochta Hai Bharat</title>
+    <desc lang="en">The host invites prominent personalities for a discussion on the latest political events.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p19782634_b_h10_aa_landscape.jpg" />
   </programme>
   <programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Poochta Hai Bharat -- Ground Zero Se</title>
-    <title lang="hi">पूछता है भारत</title>
-    <title lang="ta">பூச்தா ஹை பாரத்</title>
-    <title lang="te">పూచ్తా హై భారత్</title>
-    <desc lang="en">The host invites prominent personalities for a discussion on the latest political events and developments in the country.</desc>
-    <desc lang="hi">कार्यक्रम के प्रस्तुतकर्ता देश की नवीनतम राजनीतिक घटनाओं और विकास पर चर्चा के लिए प्रमुख हस्तियों को आमंत्रित करते हैं।</desc>
-    <desc lang="ta">அரசியல் நிகழ்வுகள் மற்றும் முன்னேற்றங்கள் குறித்த கலந்துரையாடலுக்கு முக்கிய பிரமுகர்களை தொகுப்பாளர் அழைக்கிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత రాజకీయ నాయకులు, సామాజిక కార్యకర్తలు, నిపుణులతో దేశంలోని వివిధ సమస్యల గురించి చర్చించి, విశ్లేషిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p19782634_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p19782634_b_h10_aa.jpg?lock=1280x720</image>
+    <title lang="en">Poochta Hai Bharat</title>
+    <desc lang="en">The host invites prominent personalities for a discussion on the latest political events.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p19782634_b_h10_aa_landscape.jpg" />
   </programme>
-  <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">News Ki Xray Report</title>
-    <title lang="hi">न्यूज़ की एक्स-रे रिपोर्ट</title>
-    <title lang="ta">நியூஸ் கி எக்ஸ்ரே ரிப்போர்ட்</title>
-    <title lang="te">న్యూస్ కి ఎక్స్‌రే రిపోర్ట్</title>
-    <desc lang="en">The host provides in-depth insights into the latest news of national and global significance, as well as examining and debunking fake news.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता राष्ट्रीय और वैश्विक महत्व के नवीनतम समाचारों पर गहन जानकारी प्रदान करते हैं, साथ ही फर्जी खबरों की जांच और खंडन भी करते हैं।</desc>
-    <desc lang="ta">தேசிய மற்றும் உலகளாவிய முக்கியத்துவம் வாய்ந்த சமீபத்திய செய்திகள் பற்றிய ஆழமான நுண்ணறிவு, போலிச் செய்திகளின் ஆய்வு.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382689_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382689_b_h8_aa.jpg?lock=1280x720</image>
+  <programme start="20261226143000 +0000" stop="20261226144500 +0000" channel="RepublicBharat.in@SD">
+    <title lang="en">Rashtra Sarvopari</title>
+    <desc lang="en">The host presents information about the social, economic and political issues of the day.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p30584267_b_h8_aa_landscape.jpg" />
   </programme>
-  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">News Ki Xray Report</title>
-    <title lang="hi">न्यूज़ की एक्स-रे रिपोर्ट</title>
-    <title lang="ta">நியூஸ் கி எக்ஸ்ரே ரிப்போர்ட்</title>
-    <title lang="te">న్యూస్ కి ఎక్స్‌రే రిపోర్ట్</title>
-    <desc lang="en">The host provides in-depth insights into the latest news of national and global significance, as well as examining and debunking fake news.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता राष्ट्रीय और वैश्विक महत्व के नवीनतम समाचारों पर गहन जानकारी प्रदान करते हैं, साथ ही फर्जी खबरों की जांच और खंडन भी करते हैं।</desc>
-    <desc lang="ta">தேசிய மற்றும் உலகளாவிய முக்கியத்துவம் வாய்ந்த சமீபத்திய செய்திகள் பற்றிய ஆழமான நுண்ணறிவு, போலிச் செய்திகளின் ஆய்வு.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382689_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382689_b_h8_aa.jpg?lock=1280x720</image>
+  <programme start="20261226144500 +0000" stop="20261226153000 +0000" channel="RepublicBharat.in@SD">
+    <title lang="en">Rashtra Sarvopari</title>
+    <desc lang="en">The host presents information about the social, economic and political issues of the day.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p30584267_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226153000 +0000" stop="20261226160000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
+    <desc lang="en">The host presents the latest updates about the political, social and economic issues of the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p18997050_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226160000 +0000" stop="20261226163000 +0000" channel="RepublicBharat.in@SD">
     <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
+    <desc lang="en">The host presents the latest updates about the political, social and economic issues of the world.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p18997050_b_h8_ab_landscape.jpg" />
   </programme>
   <programme start="20261226163000 +0000" stop="20261226170000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Tarkash</title>
-    <title lang="hi">तरकश</title>
-    <title lang="ta">தர்காஷ்</title>
-    <title lang="te">తార్కాష్</title>
-    <desc lang="en">The host provides a comprehensive analysis and discussion of the latest national and international issues, focusing on social, political, and financial matters.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सामाजिक, राजनीतिक और वित्तीय मुद्दों पर प्रकाश डालते हुए नवीनतम राष्ट्रीय और अंतर्राष्ट्रीय मामलों का व्यापक विश्लेषण और चर्चा प्रदान करते हैं।</desc>
-    <desc lang="ta">சமூக, அரசியல் மற்றும் நிதி விஷயங்களில் கவனம் செலுத்தி, தேசிய மற்றும் சர்வதேச பிரச்சினைகள் குறித்த விரிவான பகுப்பாய்வு.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Documentary</category>
-    <category lang="hi">डॉक्यूमेंट्री</category>
-    <category lang="ta">ஆவணப்படம்</category>
-    <category lang="te">డాక్యుమెంటరీ</category>
-    <category lang="mr">माहितीपट</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382718_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382718_b_h10_ab.jpg?lock=1280x720</image>
+    <title lang="en">Live News</title>
+    <desc lang="en">The host delivers the latest news updates regarding pressing matters of the nation.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p30335834_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226170000 +0000" stop="20261226173000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Astha Ka Mahakumbh</title>
-    <title lang="hi">आस्था का महाकुंभ</title>
-    <title lang="ta">ஆஸ்தா கா மஹாகும்ப்</title>
-    <title lang="te">అస్తా కా మహాకుంభ్</title>
-    <desc lang="en">The anchor provides the latest insights on Kumbh Mela, a major Hindu pilgrimage where devotees gather to bathe in a holy river.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता कुंभ मेले पर नवीनतम जानकारी प्रदान करते हैं, जो एक प्रमुख हिंदू तीर्थयात्रा है जहां श्रद्धालु पवित्र नदी में स्नान करने के लिए एकत्रित होते हैं।</desc>
-    <desc lang="ta">இந்துக்கள் புனித நதியில் நீராடுவதற்கு கூடிவரும் வெகுஜன இந்து யாத்திரையான கும்பமேளா பற்றிய சமீபத்திய புதுப்பிப்புகள்.</desc>
-    <desc lang="te">పవిత్ర నదిలో స్నానం చేయడానికి భక్తులు ప్రధాన హిందూ తీర్థయాత్ర కుంభమేళా గురించి తాజా అంతర్దృష్టులను అందిస్తుంది.</desc>
-    <date>20000101</date>
-    <category lang="en">Religious</category>
-    <category lang="hi">धार्मिक</category>
-    <category lang="ta">மதம் சார்ந்த</category>
-    <category lang="te">మతపరమైన</category>
-    <category lang="mr">धार्मिक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266668_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266668_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">Live News</title>
+    <desc lang="en">The host delivers the latest news updates regarding pressing matters of the nation.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p30335834_b_h8_aa_landscape.jpg" />
   </programme>
   <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Jaagte Raho</title>
-    <title lang="hi">जागते रहो</title>
-    <title lang="ta">ஜாக்தே ரஹோ</title>
-    <title lang="te">జాగ్తే రహో</title>
-    <desc lang="en">The host provides a detailed insight into some of the most raging news updates and developments pertaining to socio-economic and political issues.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सामाजिक-आर्थिक और राजनीतिक मुद्दों से संबंधित कुछ सबसे चर्चित समाचारों और घटनाक्रमों का विस्तृत विश्लेषण प्रदान करते हैं।</desc>
-    <desc lang="ta">சமூக-பொருளாதார மற்றும் அரசியல் சிக்கல்கள் தொடர்பான சில மிகவும் பரபரப்பான செய்திகள் மற்றும் முன்னேற்றங்கள் பற்றிய பார்வை.</desc>
-    <desc lang="te">వ్యాఖ్యాత సామాజిక-ఆర్థిక, రాజకీయ సమస్యలకు సంబంధించిన వార్తా విశేషాలు, పరిణామాలపై వివరణాత్మక అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18996971_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18996971_b_h10_aa.jpg?lock=1280x720</image>
+    <title lang="en">Final Cut</title>
+    <desc lang="en">The host sheds light on trailers and songs from popular upcoming movies.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p27669087_b_h8_ac_landscape.jpg" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Rapid Report</title>
-    <title lang="hi">रैपिड रिपोर्ट</title>
-    <title lang="ta">ரேபிட் ரிப்போர்ட்</title>
-    <title lang="te">ర్యాపిడ్ రిపోర్ట్</title>
-    <desc lang="en">The host presents a comprehensive and detailed coverage of the latest news and developments, domestically and internationally.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता घरेलू और अंतरराष्ट्रीय स्तर पर नवीनतम समाचारों और घटनाक्रमों का व्यापक और विस्तृत कवरेज प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உள்நாட்டிலும் சர்வதேச அளவிலும் உள்ள சமீபத்திய செய்திகள் மற்றும் முன்னேற்றங்களின் விரிவான தகவலை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచవాప్తపు రాజకీయ, సామాజిక, ఆర్ధిక, క్రీడా రంగాలకు సంబంధించిన తాజా వార్తా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Documentary</category>
-    <category lang="hi">डॉक्यूमेंट्री</category>
-    <category lang="ta">ஆவணப்படம்</category>
-    <category lang="te">డాక్యుమెంటరీ</category>
-    <category lang="mr">माहितीपट</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382710_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382710_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Poochta Hai Bharat -- Ground Zero Se</title>
-    <title lang="hi">पूछता है भारत</title>
-    <title lang="ta">பூச்தா ஹை பாரத்</title>
-    <title lang="te">పూచ్తా హై భారత్</title>
-    <desc lang="en">The host invites prominent personalities for a discussion on the latest political events and developments in the country.</desc>
-    <desc lang="hi">कार्यक्रम के प्रस्तुतकर्ता देश की नवीनतम राजनीतिक घटनाओं और विकास पर चर्चा के लिए प्रमुख हस्तियों को आमंत्रित करते हैं।</desc>
-    <desc lang="ta">அரசியல் நிகழ்வுகள் மற்றும் முன்னேற்றங்கள் குறித்த கலந்துரையாடலுக்கு முக்கிய பிரமுகர்களை தொகுப்பாளர் அழைக்கிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత రాజకీయ నాయకులు, సామాజిక కార్యకర్తలు, నిపుణులతో దేశంలోని వివిధ సమస్యల గురించి చర్చించి, విశ్లేషిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p19782634_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p19782634_b_h10_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226190000 +0000" stop="20261226193000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Poochta Hai Bharat -- Ground Zero Se</title>
-    <title lang="hi">पूछता है भारत</title>
-    <title lang="ta">பூச்தா ஹை பாரத்</title>
-    <title lang="te">పూచ్తా హై భారత్</title>
-    <desc lang="en">The host invites prominent personalities for a discussion on the latest political events and developments in the country.</desc>
-    <desc lang="hi">कार्यक्रम के प्रस्तुतकर्ता देश की नवीनतम राजनीतिक घटनाओं और विकास पर चर्चा के लिए प्रमुख हस्तियों को आमंत्रित करते हैं।</desc>
-    <desc lang="ta">அரசியல் நிகழ்வுகள் மற்றும் முன்னேற்றங்கள் குறித்த கலந்துரையாடலுக்கு முக்கிய பிரமுகர்களை தொகுப்பாளர் அழைக்கிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత రాజకీయ నాయకులు, సామాజిక కార్యకర్తలు, నిపుణులతో దేశంలోని వివిధ సమస్యల గురించి చర్చించి, విశ్లేషిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p19782634_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p19782634_b_h10_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226193000 +0000" stop="20261226200000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226200000 +0000" stop="20261226203000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226203000 +0000" stop="20261226210000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Mahabharatha</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <title lang="mr">महाभारत</title>
-    <desc lang="en">A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.</desc>
-    <desc lang="hi">हस्तिनापुर के सिंहासन के लिए कुरु वंश के उत्तराधिकारी कौरव और पांडव एक राजवंशीय संघर्ष के कारण कुरुक्षेत्र के युद्ध में उतरते हैं।</desc>
-    <desc lang="ta">ஹஸ்தினாபுரின் சிம்மாசனத்திற்காக குரு குல வம்சங்களான கௌரவர்கள் மற்றும் பாண்டவர்களுக்கு இடையேயான குருஷேத்திர போர்.</desc>
-    <desc lang="te">హస్తినాపురం సింహాసనం కోసం కురువంశస్తులైన కౌరవులకు, పాండవులకు మధ్య జరిగిన పోరాటం కురుక్షేత్ర యుద్ధానికి దారితీస్తుంది.</desc>
-    <desc lang="mr">हस्तिनापूरच्या सिंहासनासाठी कुरु कुळातील कौरव व पांडवांमधील घराणेशाहीच्या वादामुळे कुरुक्षेत्राचे युद्ध होते.</desc>
-    <credits>
-      <director>Mukesh Kumar Singh</director>
-      <director>Amarprith G</director>
-      <director>Amar Preet Chhabra</director>
-      <director>Kamal Monga</director>
-      <director>Siddharth Anand Kumar</director>
-      <director>Loknath Pandey</director>
-      <actor>Pooja Sharma</actor>
-      <actor>Saurabh Raj Jain</actor>
-      <actor>Nissar Khan</actor>
-      <actor>Rohit Bhardwaj</actor>
-      <actor>Arav Chowdhary</actor>
-      <actor>Lavanya Bhardwaj</actor>
-      <actor>Vin Rana</actor>
-      <actor>Shaheer Sheikh</actor>
-      <actor>Praneet Bhat</actor>
-      <actor>Shafaq Naaz</actor>
-      <actor>Thakur Anoop Singh</actor>
-      <actor>Aham Sharma</actor>
-      <actor>Riya Deepsi</actor>
-      <actor>Arpit Ranka</actor>
-      <actor>Nirbhay Wadhwa</actor>
-      <producer>Gayatri Gill</producer>
-      <producer>Siddharth Kumar Tewary</producer>
-      <producer>Rahul Kumar Tewary</producer>
-    </credits>
-    <date>20000101</date>
-    <category lang="en">Historical drama</category>
-    <category lang="hi">ऐतिहासिक नाटक</category>
-    <category lang="ta">வரலாற்று நாடகம்</category>
-    <category lang="te">చరిత్రాత్మక నాటకం</category>
-    <category lang="mr">ऐतिहासिक नाटक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10189213_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p10189213_b_h10_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226210000 +0000" stop="20261226213000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Mahabharatha</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <title lang="mr">महाभारत</title>
-    <desc lang="en">A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.</desc>
-    <desc lang="hi">हस्तिनापुर के सिंहासन के लिए कुरु वंश के उत्तराधिकारी कौरव और पांडव एक राजवंशीय संघर्ष के कारण कुरुक्षेत्र के युद्ध में उतरते हैं।</desc>
-    <desc lang="ta">ஹஸ்தினாபுரின் சிம்மாசனத்திற்காக குரு குல வம்சங்களான கௌரவர்கள் மற்றும் பாண்டவர்களுக்கு இடையேயான குருஷேத்திர போர்.</desc>
-    <desc lang="te">హస్తినాపురం సింహాసనం కోసం కురువంశస్తులైన కౌరవులకు, పాండవులకు మధ్య జరిగిన పోరాటం కురుక్షేత్ర యుద్ధానికి దారితీస్తుంది.</desc>
-    <desc lang="mr">हस्तिनापूरच्या सिंहासनासाठी कुरु कुळातील कौरव व पांडवांमधील घराणेशाहीच्या वादामुळे कुरुक्षेत्राचे युद्ध होते.</desc>
-    <credits>
-      <director>Mukesh Kumar Singh</director>
-      <director>Amarprith G</director>
-      <director>Amar Preet Chhabra</director>
-      <director>Kamal Monga</director>
-      <director>Siddharth Anand Kumar</director>
-      <director>Loknath Pandey</director>
-      <actor>Pooja Sharma</actor>
-      <actor>Saurabh Raj Jain</actor>
-      <actor>Nissar Khan</actor>
-      <actor>Rohit Bhardwaj</actor>
-      <actor>Arav Chowdhary</actor>
-      <actor>Lavanya Bhardwaj</actor>
-      <actor>Vin Rana</actor>
-      <actor>Shaheer Sheikh</actor>
-      <actor>Praneet Bhat</actor>
-      <actor>Shafaq Naaz</actor>
-      <actor>Thakur Anoop Singh</actor>
-      <actor>Aham Sharma</actor>
-      <actor>Riya Deepsi</actor>
-      <actor>Arpit Ranka</actor>
-      <actor>Nirbhay Wadhwa</actor>
-      <producer>Gayatri Gill</producer>
-      <producer>Siddharth Kumar Tewary</producer>
-      <producer>Rahul Kumar Tewary</producer>
-    </credits>
-    <date>20000101</date>
-    <category lang="en">Historical drama</category>
-    <category lang="hi">ऐतिहासिक नाटक</category>
-    <category lang="ta">வரலாற்று நாடகம்</category>
-    <category lang="te">చరిత్రాత్మక నాటకం</category>
-    <category lang="mr">ऐतिहासिक नाटक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10189213_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p10189213_b_h10_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226213000 +0000" stop="20261226220000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">News Ki Xray Report</title>
-    <title lang="hi">न्यूज़ की एक्स-रे रिपोर्ट</title>
-    <title lang="ta">நியூஸ் கி எக்ஸ்ரே ரிப்போர்ட்</title>
-    <title lang="te">న్యూస్ కి ఎక్స్‌రే రిపోర్ట్</title>
-    <desc lang="en">The host provides in-depth insights into the latest news of national and global significance, as well as examining and debunking fake news.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता राष्ट्रीय और वैश्विक महत्व के नवीनतम समाचारों पर गहन जानकारी प्रदान करते हैं, साथ ही फर्जी खबरों की जांच और खंडन भी करते हैं।</desc>
-    <desc lang="ta">தேசிய மற்றும் உலகளாவிய முக்கியத்துவம் வாய்ந்த சமீபத்திய செய்திகள் பற்றிய ஆழமான நுண்ணறிவு, போலிச் செய்திகளின் ஆய்வு.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382689_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382689_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226220000 +0000" stop="20261226223000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">News Ki Xray Report</title>
-    <title lang="hi">न्यूज़ की एक्स-रे रिपोर्ट</title>
-    <title lang="ta">நியூஸ் கி எக்ஸ்ரே ரிப்போர்ட்</title>
-    <title lang="te">న్యూస్ కి ఎక్స్‌రే రిపోర్ట్</title>
-    <desc lang="en">The host provides in-depth insights into the latest news of national and global significance, as well as examining and debunking fake news.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता राष्ट्रीय और वैश्विक महत्व के नवीनतम समाचारों पर गहन जानकारी प्रदान करते हैं, साथ ही फर्जी खबरों की जांच और खंडन भी करते हैं।</desc>
-    <desc lang="ta">தேசிய மற்றும் உலகளாவிய முக்கியத்துவம் வாய்ந்த சமீபத்திய செய்திகள் பற்றிய ஆழமான நுண்ணறிவு, போலிச் செய்திகளின் ஆய்வு.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382689_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382689_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226223000 +0000" stop="20261226230000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Tarkash</title>
-    <title lang="hi">तरकश</title>
-    <title lang="ta">தர்காஷ்</title>
-    <title lang="te">తార్కాష్</title>
-    <desc lang="en">The host provides a comprehensive analysis and discussion of the latest national and international issues, focusing on social, political, and financial matters.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सामाजिक, राजनीतिक और वित्तीय मुद्दों पर प्रकाश डालते हुए नवीनतम राष्ट्रीय और अंतर्राष्ट्रीय मामलों का व्यापक विश्लेषण और चर्चा प्रदान करते हैं।</desc>
-    <desc lang="ta">சமூக, அரசியல் மற்றும் நிதி விஷயங்களில் கவனம் செலுத்தி, தேசிய மற்றும் சர்வதேச பிரச்சினைகள் குறித்த விரிவான பகுப்பாய்வு.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Documentary</category>
-    <category lang="hi">डॉक्यूमेंट्री</category>
-    <category lang="ta">ஆவணப்படம்</category>
-    <category lang="te">డాక్యుమెంటరీ</category>
-    <category lang="mr">माहितीपट</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382718_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382718_b_h10_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226230000 +0000" stop="20261226233000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Jaagte Raho</title>
-    <title lang="hi">जागते रहो</title>
-    <title lang="ta">ஜாக்தே ரஹோ</title>
-    <title lang="te">జాగ్తే రహో</title>
-    <desc lang="en">The host provides a detailed insight into some of the most raging news updates and developments pertaining to socio-economic and political issues.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सामाजिक-आर्थिक और राजनीतिक मुद्दों से संबंधित कुछ सबसे चर्चित समाचारों और घटनाक्रमों का विस्तृत विश्लेषण प्रदान करते हैं।</desc>
-    <desc lang="ta">சமூக-பொருளாதார மற்றும் அரசியல் சிக்கல்கள் தொடர்பான சில மிகவும் பரபரப்பான செய்திகள் மற்றும் முன்னேற்றங்கள் பற்றிய பார்வை.</desc>
-    <desc lang="te">వ్యాఖ్యాత సామాజిక-ఆర్థిక, రాజకీయ సమస్యలకు సంబంధించిన వార్తా విశేషాలు, పరిణామాలపై వివరణాత్మక అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18996971_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18996971_b_h10_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261226233000 +0000" stop="20261227000000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Poochta Hai Bharat -- Ground Zero Se</title>
-    <title lang="hi">पूछता है भारत</title>
-    <title lang="ta">பூச்தா ஹை பாரத்</title>
-    <title lang="te">పూచ్తా హై భారత్</title>
-    <desc lang="en">The host invites prominent personalities for a discussion on the latest political events and developments in the country.</desc>
-    <desc lang="hi">कार्यक्रम के प्रस्तुतकर्ता देश की नवीनतम राजनीतिक घटनाओं और विकास पर चर्चा के लिए प्रमुख हस्तियों को आमंत्रित करते हैं।</desc>
-    <desc lang="ta">அரசியல் நிகழ்வுகள் மற்றும் முன்னேற்றங்கள் குறித்த கலந்துரையாடலுக்கு முக்கிய பிரமுகர்களை தொகுப்பாளர் அழைக்கிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత రాజకీయ నాయకులు, సామాజిక కార్యకర్తలు, నిపుణులతో దేశంలోని వివిధ సమస్యల గురించి చర్చించి, విశ్లేషిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p19782634_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p19782634_b_h10_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Poochta Hai Bharat -- Ground Zero Se</title>
-    <title lang="hi">पूछता है भारत</title>
-    <title lang="ta">பூச்தா ஹை பாரத்</title>
-    <title lang="te">పూచ్తా హై భారత్</title>
-    <desc lang="en">The host invites prominent personalities for a discussion on the latest political events and developments in the country.</desc>
-    <desc lang="hi">कार्यक्रम के प्रस्तुतकर्ता देश की नवीनतम राजनीतिक घटनाओं और विकास पर चर्चा के लिए प्रमुख हस्तियों को आमंत्रित करते हैं।</desc>
-    <desc lang="ta">அரசியல் நிகழ்வுகள் மற்றும் முன்னேற்றங்கள் குறித்த கலந்துரையாடலுக்கு முக்கிய பிரமுகர்களை தொகுப்பாளர் அழைக்கிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత రాజకీయ నాయకులు, సామాజిక కార్యకర్తలు, నిపుణులతో దేశంలోని వివిధ సమస్యల గురించి చర్చించి, విశ్లేషిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p19782634_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p19782634_b_h10_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Good Morning Bharat</title>
-    <title lang="hi">गुड मॉर्निंग भारत</title>
-    <title lang="ta">குட் மார்னிங் பாரத்</title>
-    <title lang="te">గుడ్ మార్నింగ్ భారత్</title>
-    <desc lang="en">The host presents a sharp overview of India's top headlines, offering key insights into key political shifts, economic updates and social developments shaping the day.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता देश की सामाजिक, आर्थिक और राजनीतिक कहानियों से संबंधित नवीनतम समाचारों और हालिया अपडेट प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">நாட்டின் சமூக, பொருளாதார மற்றும் அரசியல் கதைகள் தொடர்பான சமீபத்திய செய்திகள் மற்றும் சமீபத்திய புதுப்பிப்புகள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత దేశవ్యాప్తపు సామాజిక, ఆర్ధిక, రాజకీయ రంగాలకు సంబంధించిన తాజా వార్తా విశేషాలు, ఇతర పరిణామాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p27194893_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p27194893_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227010000 +0000" stop="20261227013000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Khabrein Superfat / 2 Min Dunia</title>
-    <title lang="hi">ख़बरें सुपरफास्ट / 2 मिनट दुनिया</title>
-    <title lang="ta">கப்ரேன் சூப்பர்ஃபாஸ்ட் / 2 மின் துனியா</title>
-    <title lang="te">ఖబ్రెన్ సూపర్‌ఫాస్ట్ / 2 మినిట్స్ దునియా</title>
-    <desc lang="en">The host presents the latest political, social, sports and economic news updates and speaks about the recent developments from around the world.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता नवीनतम राजनीतिक, सामाजिक, खेल और आर्थिक समाचारों के अपडेट प्रस्तुत करते हैं और विश्वभर के हालिया घटनाक्रमों पर चर्चा करते हैं।</desc>
-    <desc lang="ta">சமீபத்திய அரசியல், சமூக, விளையாட்டு மற்றும் பொருளாதார செய்திகள் மற்றும் உலகெங்கிலுமிருந்து சமீபத்திய முன்னேற்றங்கள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత రాజకీయ, సామాజిక, క్రీడలు, ఆర్థిక వార్తల విశేషాలను అందిస్తారు, ప్రపంచవ్యాప్తపు ఇటీవలి పరిణామాలపై మాట్లాడతారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Documentary</category>
-    <category lang="hi">डॉक्यूमेंट्री</category>
-    <category lang="ta">ஆவணப்படம்</category>
-    <category lang="te">డాక్యుమెంటరీ</category>
-    <category lang="mr">माहितीपट</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393169_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393169_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Jaag Utha Bharat</title>
-    <title lang="hi">जाग उठा भारत</title>
-    <title lang="ta">ஜாக் உட்டா பாரத்</title>
-    <title lang="te">జాగ్ ఉఠా భారత్</title>
-    <desc lang="en">The host provides an extensive analysis of the latest developments in a range of key issues affecting the country and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता देश और दुनिया पर असर डालने वाले कई अहम मुद्दों से जुड़ी ताज़ा घटनाओं का विस्तार से विश्लेषण करते हैं।</desc>
-    <desc lang="ta">நாட்டையும் உலகையும் பாதிக்கும் முக்கிய பிரச்சினைகளின் வரம்பில் சமீபத்திய முன்னேற்றங்கள் பற்றிய பகுப்பாய்வை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393162_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393162_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227020000 +0000" stop="20261227023000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Jaag Utha Bharat</title>
-    <title lang="hi">जाग उठा भारत</title>
-    <title lang="ta">ஜாக் உட்டா பாரத்</title>
-    <title lang="te">జాగ్ ఉఠా భారత్</title>
-    <desc lang="en">The host provides an extensive analysis of the latest developments in a range of key issues affecting the country and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता देश और दुनिया पर असर डालने वाले कई अहम मुद्दों से जुड़ी ताज़ा घटनाओं का विस्तार से विश्लेषण करते हैं।</desc>
-    <desc lang="ta">நாட்டையும் உலகையும் பாதிக்கும் முக்கிய பிரச்சினைகளின் வரம்பில் சமீபத்திய முன்னேற்றங்கள் பற்றிய பகுப்பாய்வை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393162_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393162_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Samay Sanyog: Astro Show</title>
-    <title lang="hi">समय संयोग: एस्ट्रो शो</title>
-    <title lang="ta">சமைய் சன்யோக்: அஸ்ட்ரோ ஷோ</title>
-    <title lang="te">సమయ్ సంయోగ్: ఆస్ట్రో షో</title>
-    <desc lang="en">An eminent astrologer gives a comprehensive insight into the planetary positions and makes predictions for various zodiac signs.</desc>
-    <desc lang="hi">एक प्रख्यात ज्योतिषी ग्रहों की स्थिति का विस्तृत विश्लेषण करते हैं और विभिन्न राशियों के लिए भविष्यवाणियां करते हैं।</desc>
-    <desc lang="ta">பிரபல ஜோதிடர் கிரக நிலைகளை பற்றிய விரிவான பார்வையை அளிப்பதோடு, பல்வேறு இராசி அறிகுறிகளுக்கான கணிப்புகளை வழங்குகிறார்.</desc>
-    <desc lang="te">ఒక జ్యోతిష్కుడు వివిధ రాశుల వారిపై గ్రహాల ప్రభావాన్ని అధ్యయనం చేసి, వాటికి తగిన సూచనలు, పరిహారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Documentary</category>
-    <category lang="hi">डॉक्यूमेंट्री</category>
-    <category lang="ta">ஆவணப்படம்</category>
-    <category lang="te">డాక్యుమెంటరీ</category>
-    <category lang="mr">माहितीपट</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28514132_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28514132_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Raftaar 100</title>
-    <title lang="hi">रफ्तार 100</title>
-    <title lang="ta">ரஃப்தார் 100</title>
-    <title lang="te">రఫ్తార్ 100</title>
-    <desc lang="en">The host sheds light on the latest updates and developments pertaining to politics, economic, sports and entertainment news happening in India.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता भारत में घटित हो रही राजनीति, अर्थव्यवस्था, खेल और मनोरंजन से संबंधित नवीनतम अपडेट और घटनाक्रमों के बारे में बताते हैं।</desc>
-    <desc lang="ta">இந்தியாவில் நடக்கும் அரசியல், பொருளாதாரம், விளையாட்டு மற்றும் பொழுதுபோக்கு செய்திகள் தொடர்பான விளக்கம்.</desc>
-    <desc lang="te">వ్యాఖ్యాత దేశంలో జరుగుతున్న రాజకీయాలు, ఆర్థిక, క్రీడలు, వినోద వార్తలకు సంబంధించిన తాజా విశేషాలు, పరిణామాలపై వివరిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p20819039_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p20819039_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Bullet 100</title>
-    <title lang="hi">बुलेट 100</title>
-    <title lang="ta">புல்லட் 100</title>
-    <title lang="te">బుల్లెట్ 100</title>
-    <desc lang="en">The host presents a comprehensive and detailed coverage of the latest news and developments, domestically and internationally.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता देश और विदेश की ताज़ा ख़बरों और घटनाक्रमों की व्यापक और विस्तृत कवरेज पेश करते हैं।</desc>
-    <desc lang="ta">உள்நாட்டிலும் சர்வதேச அளவிலும் சமீபத்திய செய்திகள் மற்றும் முன்னேற்றங்கள் பற்றிய விரிவான தகவல்களை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, అంతర్జాతీయ రంగాలకు చెందిన తాజా వార్తా విశేషాలు, పరిణామాలపై వివరణాత్మక నివేదిక అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18670507_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18670507_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking / 2 Min Bharat</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 2 मिनट भारत</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 2 மினிட் பாரத்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 2 మినిట్స్ భారత్</title>
-    <desc lang="en">The host presents the latest live news updates; the host sheds light on top news stories from across the nation and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता ताज़ा समाचार सुर्खियां प्रस्तुत करते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता देश और दुनिया भर की अहम ख़बरों पर प्रकाश डालते हैं।</desc>
-    <desc lang="ta">செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; நாடு மற்றும் உலகம் முழுவதிலும் உள்ள முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత, తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత జాతీయ, అంతర్జాతీయ ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393179_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393179_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking / 5 Mein 25</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 5 में 25</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 5 மெய்ன் 25</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 5 మే 25</title>
-    <desc lang="en">The host sheds light on the latest news and updates from across the world, live; the host presents the top 25 news stories.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता दुनिया भर की ताज़ा ख़बरों और घटनाक्रमों पर जानकारी देते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता टॉप 25 समाचार सुर्खियां प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">நாடு மற்றும் உலகம் முழுவதிலும் இருந்து செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; இருபத்தி ஐந்து முக்கிய செய்திகள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత 25 ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393184_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393184_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking / 5 Mein 25</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 5 में 25</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 5 மெய்ன் 25</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 5 మే 25</title>
-    <desc lang="en">The host sheds light on the latest news and updates from across the world, live; the host presents the top 25 news stories.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता दुनिया भर की ताज़ा ख़बरों और घटनाक्रमों पर जानकारी देते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता टॉप 25 समाचार सुर्खियां प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">நாடு மற்றும் உலகம் முழுவதிலும் இருந்து செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; இருபத்தி ஐந்து முக்கிய செய்திகள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత 25 ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393184_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393184_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227063000 +0000" stop="20261227070000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking / 2 Min Bharat</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 2 मिनट भारत</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 2 மினிட் பாரத்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 2 మినిట్స్ భారత్</title>
-    <desc lang="en">The host presents the latest live news updates; the host sheds light on top news stories from across the nation and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता ताज़ा समाचार सुर्खियां प्रस्तुत करते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता देश और दुनिया भर की अहम ख़बरों पर प्रकाश डालते हैं।</desc>
-    <desc lang="ta">செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; நாடு மற்றும் உலகம் முழுவதிலும் உள்ள முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత, తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత జాతీయ, అంతర్జాతీయ ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393179_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393179_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227070000 +0000" stop="20261227073000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">7 Mein 70</title>
-    <title lang="hi">7 में 70</title>
-    <title lang="ta">7 மெய்ன் 70</title>
-    <title lang="te">7 మె 70</title>
-    <desc lang="en">The host presents the 70 most important news stories in seven minutes, covering the latest updates from the country's social, political and economic environment.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता सात मिनट में देश के सामाजिक, राजनीतिक और आर्थिक मुद्दों से जुड़ी ताज़ा जानकारी के साथ 70 सबसे अहम ख़बरें पेश करते हैं।</desc>
-    <desc lang="ta">நாடு மற்றும் உலகம் முழுவதிலுமிருந்து அரசியல், சமூக, பொருளாதாரம் தொடர்பான எழுபது முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచవ్యాప్తపు రాజకీయ, సామాజిక, ఆర్ధిక, క్రీడా రంగాలకు చెందిన 70 ప్రధాన వార్తా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393155_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393155_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">5 Mein 25 / Aastha Ka Mahakumbh</title>
-    <title lang="hi">5 में 25 / आस्था का महाकुंभ</title>
-    <title lang="ta">5 மெய்ன் 25 / ஆஸ்தா கா மஹாகும்ப்</title>
-    <title lang="te">5 మే 25 / ఆస్థా కా మహాకుంభ్</title>
-    <desc lang="en">The anchor delivers the top news stories of the week; the host covers the latest updates on Kumbh Mela, a major Hindu pilgrimage.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता हफ़्ते की अहम ख़बरें बताते हैं; प्रस्तुतकर्ता हिंदुओं के एक बड़े तीर्थ-स्थल, कुंभ मेले से जुड़ी ताज़ा जानकारी देते हैं।</desc>
-    <desc lang="ta">வாரத்தின் முக்கிய செய்திகள்; ஒரு முக்கிய இந்து புனித யாத்திரையான கும்பமேளா பற்றிய சமீபத்திய புதுப்பிப்புகள்.</desc>
-    <desc lang="te">వ్యాఖ్యాత వారంలోని అగ్ర వార్తలను అందిస్తారు; వ్యాఖ్యాత హిందూ తీర్థయాత్ర అయిన కుంభమేళా గురించి తాజా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Religious</category>
-    <category lang="hi">धार्मिक</category>
-    <category lang="ta">மதம் சார்ந்த</category>
-    <category lang="te">మతపరమైన</category>
-    <category lang="mr">धार्मिक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266667_b_h9_ac.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266667_b_h8_ac.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Dopahar Dhamaka Special</title>
-    <title lang="hi">दोपहर धमाका</title>
-    <title lang="ta">தோபஹார் தமாகா</title>
-    <title lang="te">దోపహర్ ధమాకా</title>
-    <desc lang="en">The host presents the latest updates pertaining to the current socio-political and economic issues of the day across the nation.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता देश भर में आज के सामाजिक-राजनीतिक और आर्थिक मुद्दों से जुड़ी ताज़ा जानकारी पेश करते हैं।</desc>
-    <desc lang="ta">நாடு முழுவதும் அன்றைய தின சமூக-அரசியல் மற்றும் பொருளாதாரம் தொடர்பான சமீபத்திய புதுப்பிப்புகளை தொகுப்பாளர் வழங்குகிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత దేశంలోని ఈనాటి సామాజిక-రాజకీయ, ఆర్థిక విషయాలకు సంబంధించిన తాజా వార్తా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p656433_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p656433_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">7 Mein 70</title>
-    <title lang="hi">7 में 70</title>
-    <title lang="ta">7 மெய்ன் 70</title>
-    <title lang="te">7 మె 70</title>
-    <desc lang="en">The host presents the 70 most important news stories in seven minutes, covering the latest updates from the country's social, political and economic environment.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता सात मिनट में देश के सामाजिक, राजनीतिक और आर्थिक मुद्दों से जुड़ी ताज़ा जानकारी के साथ 70 सबसे अहम ख़बरें पेश करते हैं।</desc>
-    <desc lang="ta">நாடு மற்றும் உலகம் முழுவதிலுமிருந்து அரசியல், சமூக, பொருளாதாரம் தொடர்பான எழுபது முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచవ్యాప్తపు రాజకీయ, సామాజిక, ఆర్ధిక, క్రీడా రంగాలకు చెందిన 70 ప్రధాన వార్తా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393155_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393155_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking / 2 Min Bharat</title>
-    <title lang="hi">लाइव एण्ड ब्रेकिंग / 2 मिनट भारत</title>
-    <title lang="ta">லைவ் அண்ட் ப்ரேக்கிங் / 2 மினிட் பாரத்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్ / 2 మినిట్స్ భారత్</title>
-    <desc lang="en">The host presents the latest live news updates; the host sheds light on top news stories from across the nation and the world.</desc>
-    <desc lang="hi">समाचार प्रस्तुतकर्ता ताज़ा समाचार सुर्खियां प्रस्तुत करते हैं, सीधा प्रसारण; समाचार प्रस्तुतकर्ता देश और दुनिया भर की अहम ख़बरों पर प्रकाश डालते हैं।</desc>
-    <desc lang="ta">செய்தி புதுப்பிப்புகளை வழங்கும் தொகுப்பாளர்; நாடு மற்றும் உலகம் முழுவதிலும் உள்ள முக்கிய செய்திகளை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత, తాజా వార్తా విశేషాలను అందిస్తారు; వ్యాఖ్యాత జాతీయ, అంతర్జాతీయ ప్రధాన వార్తా కథనాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28393179_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28393179_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Rajdhani Ka Rann</title>
-    <title lang="hi">राजधानी का रण</title>
-    <title lang="ta">ராஜ்தானி கா ரன்</title>
-    <title lang="te">రాజధాని క రణ్</title>
-    <desc lang="en">The host sheds light on the strategies of the candidates as well as the various political parties competing for power in the 2025 elections in Delhi.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिल्ली में 2025 के चुनावों में सत्ता के लिए मुकाबला कर रहे उम्मीदवारों और अलग-अलग राजनीतिक पार्टियों की रणनीतियों पर रोशनी डालते हैं।</desc>
-    <desc lang="ta">டெல்லியில் 2025 தேர்தலில் போட்டியிடும் வேட்பாளர்கள் மற்றும் அரசியல் கட்சிகளின் உத்திகளை விளக்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత 2025 ఢిల్లీ ఎన్నికలలో అధికారం కోసం పోటీపడే అభ్యర్థులు, రాజకీయ పార్టీల వ్యూహాల గురించి వివరిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29262692_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29262692_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227110000 +0000" stop="20261227113000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227113000 +0000" stop="20261227120000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Prahar</title>
-    <title lang="hi">प्रहार</title>
-    <title lang="ta">ப்ரஹார்</title>
-    <title lang="te">ప్రహార్</title>
-    <desc lang="en">The host sheds light on several important and brewing issues of public interest in a detailed but simple and easy-to-understand manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सरल और आसान शब्दों में जनहित के कई महत्वपूर्ण और उभरते मुद्दों पर विस्तृत जानकारी प्रदान करते हैं।</desc>
-    <desc lang="ta">பொது நலன் சார்ந்த பல முக்கியமான மற்றும் சுவாரஸ்யமான பிரச்சினைகளை தொகுப்பாளர் விரிவாகவும், எளிமையாகவும் விளக்குகிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రజా ఆసక్తికి సంబంధించిన అనేక ముఖ్యమైన సమస్యల గురించి సులభంగా అర్థం చేసుకునే పద్ధతిలో తెలియజేస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p13797239_b_h9_ac.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p13797239_b_h8_ac.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Prahar</title>
-    <title lang="hi">प्रहार</title>
-    <title lang="ta">ப்ரஹார்</title>
-    <title lang="te">ప్రహార్</title>
-    <desc lang="en">The host sheds light on several important and brewing issues of public interest in a detailed but simple and easy-to-understand manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सरल और आसान शब्दों में जनहित के कई महत्वपूर्ण और उभरते मुद्दों पर विस्तृत जानकारी प्रदान करते हैं।</desc>
-    <desc lang="ta">பொது நலன் சார்ந்த பல முக்கியமான மற்றும் சுவாரஸ்யமான பிரச்சினைகளை தொகுப்பாளர் விரிவாகவும், எளிமையாகவும் விளக்குகிறார்.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రజా ఆసక్తికి సంబంధించిన అనేక ముఖ్యమైన సమస్యల గురించి సులభంగా అర్థం చేసుకునే పద్ధతిలో తెలియజేస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p13797239_b_h9_ac.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p13797239_b_h8_ac.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227123000 +0000" stop="20261227130000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Mahabharatha</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <title lang="mr">महाभारत</title>
-    <desc lang="en">A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.</desc>
-    <desc lang="hi">हस्तिनापुर के सिंहासन के लिए कुरु वंश के उत्तराधिकारी कौरव और पांडव एक राजवंशीय संघर्ष के कारण कुरुक्षेत्र के युद्ध में उतरते हैं।</desc>
-    <desc lang="ta">ஹஸ்தினாபுரின் சிம்மாசனத்திற்காக குரு குல வம்சங்களான கௌரவர்கள் மற்றும் பாண்டவர்களுக்கு இடையேயான குருஷேத்திர போர்.</desc>
-    <desc lang="te">హస్తినాపురం సింహాసనం కోసం కురువంశస్తులైన కౌరవులకు, పాండవులకు మధ్య జరిగిన పోరాటం కురుక్షేత్ర యుద్ధానికి దారితీస్తుంది.</desc>
-    <desc lang="mr">हस्तिनापूरच्या सिंहासनासाठी कुरु कुळातील कौरव व पांडवांमधील घराणेशाहीच्या वादामुळे कुरुक्षेत्राचे युद्ध होते.</desc>
-    <credits>
-      <director>Mukesh Kumar Singh</director>
-      <director>Amarprith G</director>
-      <director>Amar Preet Chhabra</director>
-      <director>Kamal Monga</director>
-      <director>Siddharth Anand Kumar</director>
-      <director>Loknath Pandey</director>
-      <actor>Pooja Sharma</actor>
-      <actor>Saurabh Raj Jain</actor>
-      <actor>Nissar Khan</actor>
-      <actor>Rohit Bhardwaj</actor>
-      <actor>Arav Chowdhary</actor>
-      <actor>Lavanya Bhardwaj</actor>
-      <actor>Vin Rana</actor>
-      <actor>Shaheer Sheikh</actor>
-      <actor>Praneet Bhat</actor>
-      <actor>Shafaq Naaz</actor>
-      <actor>Thakur Anoop Singh</actor>
-      <actor>Aham Sharma</actor>
-      <actor>Riya Deepsi</actor>
-      <actor>Arpit Ranka</actor>
-      <actor>Nirbhay Wadhwa</actor>
-      <producer>Gayatri Gill</producer>
-      <producer>Siddharth Kumar Tewary</producer>
-      <producer>Rahul Kumar Tewary</producer>
-    </credits>
-    <date>20000101</date>
-    <category lang="en">Historical drama</category>
-    <category lang="hi">ऐतिहासिक नाटक</category>
-    <category lang="ta">வரலாற்று நாடகம்</category>
-    <category lang="te">చరిత్రాత్మక నాటకం</category>
-    <category lang="mr">ऐतिहासिक नाटक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10189213_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p10189213_b_h10_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Mahabharatha</title>
-    <title lang="ta">மஹாபாரத்</title>
-    <title lang="te">మహాభారత్</title>
-    <title lang="mr">महाभारत</title>
-    <desc lang="en">A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War.</desc>
-    <desc lang="hi">हस्तिनापुर के सिंहासन के लिए कुरु वंश के उत्तराधिकारी कौरव और पांडव एक राजवंशीय संघर्ष के कारण कुरुक्षेत्र के युद्ध में उतरते हैं।</desc>
-    <desc lang="ta">ஹஸ்தினாபுரின் சிம்மாசனத்திற்காக குரு குல வம்சங்களான கௌரவர்கள் மற்றும் பாண்டவர்களுக்கு இடையேயான குருஷேத்திர போர்.</desc>
-    <desc lang="te">హస్తినాపురం సింహాసనం కోసం కురువంశస్తులైన కౌరవులకు, పాండవులకు మధ్య జరిగిన పోరాటం కురుక్షేత్ర యుద్ధానికి దారితీస్తుంది.</desc>
-    <desc lang="mr">हस्तिनापूरच्या सिंहासनासाठी कुरु कुळातील कौरव व पांडवांमधील घराणेशाहीच्या वादामुळे कुरुक्षेत्राचे युद्ध होते.</desc>
-    <credits>
-      <director>Mukesh Kumar Singh</director>
-      <director>Amarprith G</director>
-      <director>Amar Preet Chhabra</director>
-      <director>Kamal Monga</director>
-      <director>Siddharth Anand Kumar</director>
-      <director>Loknath Pandey</director>
-      <actor>Pooja Sharma</actor>
-      <actor>Saurabh Raj Jain</actor>
-      <actor>Nissar Khan</actor>
-      <actor>Rohit Bhardwaj</actor>
-      <actor>Arav Chowdhary</actor>
-      <actor>Lavanya Bhardwaj</actor>
-      <actor>Vin Rana</actor>
-      <actor>Shaheer Sheikh</actor>
-      <actor>Praneet Bhat</actor>
-      <actor>Shafaq Naaz</actor>
-      <actor>Thakur Anoop Singh</actor>
-      <actor>Aham Sharma</actor>
-      <actor>Riya Deepsi</actor>
-      <actor>Arpit Ranka</actor>
-      <actor>Nirbhay Wadhwa</actor>
-      <producer>Gayatri Gill</producer>
-      <producer>Siddharth Kumar Tewary</producer>
-      <producer>Rahul Kumar Tewary</producer>
-    </credits>
-    <date>20000101</date>
-    <category lang="en">Historical drama</category>
-    <category lang="hi">ऐतिहासिक नाटक</category>
-    <category lang="ta">வரலாற்று நாடகம்</category>
-    <category lang="te">చరిత్రాత్మక నాటకం</category>
-    <category lang="mr">ऐतिहासिक नाटक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p10189213_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p10189213_b_h10_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227140000 +0000" stop="20261227143000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Live &amp; Breaking</title>
-    <title lang="hi">लाइव एंड ब्रेकिंग</title>
-    <title lang="ta">லைவ் &amp; பிரேக்கிங்</title>
-    <title lang="te">లైవ్ అండ్ బ్రేకింగ్</title>
-    <desc lang="en">The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता दिन के सामाजिक, आर्थिक और राजनीतिक मुद्दों के बारे में जानकारी प्रस्तुत करते हैं और वर्तमान घटनाओं पर लाइव अपडेट प्रदान करते हैं।</desc>
-    <desc lang="ta">அன்றைய சமூக, பொருளாதார மற்றும் அரசியல் பிரச்சினைகள் பற்றிய தகவல்களோடு, தற்போதைய நிகழ்வுகள், புதுப்பிப்புகளை வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ఈనాటి సామాజిక, ఆర్థిక, రాజకీయ సమస్యల గురించి సమాచారం, ప్రస్తుత సంఘటనలపై ప్రత్యక్ష ప్రసారాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266666_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266666_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">News Ki Xray Report</title>
-    <title lang="hi">न्यूज़ की एक्स-रे रिपोर्ट</title>
-    <title lang="ta">நியூஸ் கி எக்ஸ்ரே ரிப்போர்ட்</title>
-    <title lang="te">న్యూస్ కి ఎక్స్‌రే రిపోర్ట్</title>
-    <desc lang="en">The host provides in-depth insights into the latest news of national and global significance, as well as examining and debunking fake news.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता राष्ट्रीय और वैश्विक महत्व के नवीनतम समाचारों पर गहन जानकारी प्रदान करते हैं, साथ ही फर्जी खबरों की जांच और खंडन भी करते हैं।</desc>
-    <desc lang="ta">தேசிய மற்றும் உலகளாவிய முக்கியத்துவம் வாய்ந்த சமீபத்திய செய்திகள் பற்றிய ஆழமான நுண்ணறிவு, போலிச் செய்திகளின் ஆய்வு.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382689_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382689_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">News Ki Xray Report</title>
-    <title lang="hi">न्यूज़ की एक्स-रे रिपोर्ट</title>
-    <title lang="ta">நியூஸ் கி எக்ஸ்ரே ரிப்போர்ட்</title>
-    <title lang="te">న్యూస్ కి ఎక్స్‌రే రిపోర్ట్</title>
-    <desc lang="en">The host provides in-depth insights into the latest news of national and global significance, as well as examining and debunking fake news.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता राष्ट्रीय और वैश्विक महत्व के नवीनतम समाचारों पर गहन जानकारी प्रदान करते हैं, साथ ही फर्जी खबरों की जांच और खंडन भी करते हैं।</desc>
-    <desc lang="ta">தேசிய மற்றும் உலகளாவிய முக்கியத்துவம் வாய்ந்த சமீபத்திய செய்திகள் பற்றிய ஆழமான நுண்ணறிவு, போலிச் செய்திகளின் ஆய்வு.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382689_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382689_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Ye Bharat Ki Baat Hai</title>
-    <title lang="hi">ये भारत की बात है</title>
-    <title lang="ta">யே பாரத் கி பாத் ஹை</title>
-    <title lang="te">యే భారత్ కి బాత్ హై</title>
-    <desc lang="en">The host presents the latest updates pertaining to the political, social and economic issues of the world in an in-depth manner.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता विश्व के राजनीतिक, सामाजिक और आर्थिक मुद्दों से संबंधित नवीनतम अपडेट को गहन तरीके से प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உலகின் அரசியல், சமூக மற்றும் பொருளாதாரப் பிரச்சினைகள் தொடர்பான சமீபத்திய புதுப்பிப்புகளை ஆழமான முறையில் வழங்குகிறது.</desc>
-    <desc lang="te">వ్యాఖ్యాత ప్రపంచంలోని రాజకీయ, సామాజిక మరియు ఆర్థిక సమస్యలకు సంబంధించిన తాజా విశేషాలను లోతైన పద్ధతిలో అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18997050_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18997050_b_h8_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227163000 +0000" stop="20261227170000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Tarkash</title>
-    <title lang="hi">तरकश</title>
-    <title lang="ta">தர்காஷ்</title>
-    <title lang="te">తార్కాష్</title>
-    <desc lang="en">The host provides a comprehensive analysis and discussion of the latest national and international issues, focusing on social, political, and financial matters.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सामाजिक, राजनीतिक और वित्तीय मुद्दों पर प्रकाश डालते हुए नवीनतम राष्ट्रीय और अंतर्राष्ट्रीय मामलों का व्यापक विश्लेषण और चर्चा प्रदान करते हैं।</desc>
-    <desc lang="ta">சமூக, அரசியல் மற்றும் நிதி விஷயங்களில் கவனம் செலுத்தி, தேசிய மற்றும் சர்வதேச பிரச்சினைகள் குறித்த விரிவான பகுப்பாய்வு.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచ ప్రాముఖ్యత కలిగిన తాజా వార్తా విశేషాలు, పరిణామాలపై లోతైన అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Documentary</category>
-    <category lang="hi">डॉक्यूमेंट्री</category>
-    <category lang="ta">ஆவணப்படம்</category>
-    <category lang="te">డాక్యుమెంటరీ</category>
-    <category lang="mr">माहितीपट</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382718_b_h9_ab.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382718_b_h10_ab.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227170000 +0000" stop="20261227173000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Astha Ka Mahakumbh</title>
-    <title lang="hi">आस्था का महाकुंभ</title>
-    <title lang="ta">ஆஸ்தா கா மஹாகும்ப்</title>
-    <title lang="te">అస్తా కా మహాకుంభ్</title>
-    <desc lang="en">The anchor provides the latest insights on Kumbh Mela, a major Hindu pilgrimage where devotees gather to bathe in a holy river.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता कुंभ मेले पर नवीनतम जानकारी प्रदान करते हैं, जो एक प्रमुख हिंदू तीर्थयात्रा है जहां श्रद्धालु पवित्र नदी में स्नान करने के लिए एकत्रित होते हैं।</desc>
-    <desc lang="ta">இந்துக்கள் புனித நதியில் நீராடுவதற்கு கூடிவரும் வெகுஜன இந்து யாத்திரையான கும்பமேளா பற்றிய சமீபத்திய புதுப்பிப்புகள்.</desc>
-    <desc lang="te">పవిత్ర నదిలో స్నానం చేయడానికి భక్తులు ప్రధాన హిందూ తీర్థయాత్ర కుంభమేళా గురించి తాజా అంతర్దృష్టులను అందిస్తుంది.</desc>
-    <date>20000101</date>
-    <category lang="en">Religious</category>
-    <category lang="hi">धार्मिक</category>
-    <category lang="ta">மதம் சார்ந்த</category>
-    <category lang="te">మతపరమైన</category>
-    <category lang="mr">धार्मिक</category>
-    <icon src="https://dtli.tmsimg.com/assets/p29266668_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p29266668_b_h8_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227173000 +0000" stop="20261227180000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Jaagte Raho</title>
-    <title lang="hi">जागते रहो</title>
-    <title lang="ta">ஜாக்தே ரஹோ</title>
-    <title lang="te">జాగ్తే రహో</title>
-    <desc lang="en">The host provides a detailed insight into some of the most raging news updates and developments pertaining to socio-economic and political issues.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता सामाजिक-आर्थिक और राजनीतिक मुद्दों से संबंधित कुछ सबसे चर्चित समाचारों और घटनाक्रमों का विस्तृत विश्लेषण प्रदान करते हैं।</desc>
-    <desc lang="ta">சமூக-பொருளாதார மற்றும் அரசியல் சிக்கல்கள் தொடர்பான சில மிகவும் பரபரப்பான செய்திகள் மற்றும் முன்னேற்றங்கள் பற்றிய பார்வை.</desc>
-    <desc lang="te">వ్యాఖ్యాత సామాజిక-ఆర్థిక, రాజకీయ సమస్యలకు సంబంధించిన వార్తా విశేషాలు, పరిణామాలపై వివరణాత్మక అంతర్దృష్టిని అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">News</category>
-    <category lang="hi">समाचार</category>
-    <category lang="ta">செய்தி</category>
-    <category lang="te">వార్తలు</category>
-    <category lang="mr">बातम्या</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18996971_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p18996971_b_h10_aa.jpg?lock=1280x720</image>
-  </programme>
-  <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="RepublicBharat.in@SD">
-    <title lang="en">Rapid Report</title>
-    <title lang="hi">रैपिड रिपोर्ट</title>
-    <title lang="ta">ரேபிட் ரிப்போர்ட்</title>
-    <title lang="te">ర్యాపిడ్ రిపోర్ట్</title>
-    <desc lang="en">The host presents a comprehensive and detailed coverage of the latest news and developments, domestically and internationally.</desc>
-    <desc lang="hi">प्रस्तुतकर्ता घरेलू और अंतरराष्ट्रीय स्तर पर नवीनतम समाचारों और घटनाक्रमों का व्यापक और विस्तृत कवरेज प्रस्तुत करते हैं।</desc>
-    <desc lang="ta">உள்நாட்டிலும் சர்வதேச அளவிலும் உள்ள சமீபத்திய செய்திகள் மற்றும் முன்னேற்றங்களின் விரிவான தகவலை வழங்கும் தொகுப்பாளர்.</desc>
-    <desc lang="te">వ్యాఖ్యాత జాతీయ, ప్రపంచవాప్తపు రాజకీయ, సామాజిక, ఆర్ధిక, క్రీడా రంగాలకు సంబంధించిన తాజా వార్తా విశేషాలను అందిస్తారు.</desc>
-    <date>20000101</date>
-    <category lang="en">Documentary</category>
-    <category lang="hi">डॉक्यूमेंट्री</category>
-    <category lang="ta">ஆவணப்படம்</category>
-    <category lang="te">డాక్యుమెంటరీ</category>
-    <category lang="mr">माहितीपट</category>
-    <icon src="https://dtli.tmsimg.com/assets/p28382710_b_h9_aa.jpg?lock=880x660" />
-    <image>https://dtli.tmsimg.com/assets/p28382710_b_h8_aa.jpg?lock=1280x720</image>
+    <title lang="en">Rapid Fire</title>
+    <desc lang="en">The host sheds light on some of the latest national as well as regional news updates.</desc>
+    <icon src="https://d1kcc9uw70eqc1.cloudfront.net/p29191773_b_h10_ab_landscape.jpg" />
   </programme>
   <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="RepublicTV.in@SD">
     <title lang="en">R News</title>
@@ -10778,7 +8955,8 @@
   <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="RepublicTV.in@SD">
     <title lang="en">Nationalist Collective</title>
     <date>20000101</date>
-    <icon src="https://epg-garcenote-assets.s3.amazonaws.com/dishtvd2h/resources/assets/thumbnails/programs/default/default_880x660.png" />
+    <icon src="https://dtli.tmsimg.com/assets/p34974158_b_h9_aa.jpg?lock=880x660" />
+    <image>https://dtli.tmsimg.com/assets/p34974158_b_h8_aa.jpg?lock=1280x720</image>
   </programme>
   <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="RepublicTV.in@SD">
     <title lang="en">Live And Breaking</title>
