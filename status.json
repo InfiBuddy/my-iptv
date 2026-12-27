@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-27T13:38:32+00:00",
+  "updated": "2026-12-27T22:28:15+00:00",
   "channels": 28,
   "missing_upstream": [
     "WION.in@SD"
   ],
   "unreachable_from_github": [
     "AajTak.in@SD",
+    "NDTVIndia.in@SD",
     "TimesNow.in@SD"
   ],
   "detail": [
@@ -79,7 +80,7 @@
       "key": "NDTVIndia.in@SD",
       "name": "NDTV India",
       "streams_available": 1,
-      "best_stream_ok": true
+      "best_stream_ok": false
     },
     {
       "key": "News18Gujarati.in@SD",
