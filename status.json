@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-28T22:43:09+00:00",
+  "updated": "2026-12-29T07:24:30+00:00",
   "channels": 28,
   "missing_upstream": [
     "WION.in@SD"
   ],
   "unreachable_from_github": [
     "AajTak.in@SD",
+    "News18India.in@SD",
     "TimesNow.in@SD"
   ],
   "detail": [
@@ -91,7 +92,7 @@
       "key": "News18India.in@SD",
       "name": "News18 India",
       "streams_available": 1,
-      "best_stream_ok": true
+      "best_stream_ok": false
     },
     {
       "key": "News24.in@SD",
