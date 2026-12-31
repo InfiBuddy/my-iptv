@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-30T19:43:51+00:00",
+  "updated": "2026-12-31T06:51:02+00:00",
   "channels": 28,
   "missing_upstream": [
     "WION.in@SD"
   ],
   "unreachable_from_github": [
     "AajTak.in@SD",
-    "TimesNow.in@SD",
-    "Zee24Kalak.in@SD"
+    "TimesNow.in@SD"
   ],
   "detail": [
     {
@@ -170,7 +169,7 @@
       "key": "Zee24Kalak.in@SD",
       "name": "Zee 24 Kalak",
       "streams_available": 1,
-      "best_stream_ok": false
+      "best_stream_ok": true
     },
     {
       "key": "ZeeNews.in@SD",
