@@ -1,12 +1,11 @@
 {
-  "updated": "2027-01-01T20:04:27+00:00",
+  "updated": "2027-01-02T06:47:01+00:00",
   "channels": 28,
   "missing_upstream": [
     "WION.in@SD"
   ],
   "unreachable_from_github": [
     "AajTak.in@SD",
-    "DDNews.in@SD",
     "TimesNow.in@SD"
   ],
   "detail": [
@@ -38,7 +37,7 @@
       "key": "DDNews.in@SD",
       "name": "DD News",
       "streams_available": 1,
-      "best_stream_ok": false
+      "best_stream_ok": true
     },
     {
       "key": "GSTV.in@SD",
